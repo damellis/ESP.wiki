@@ -4,6 +4,8 @@ Björn Hartmann, Leith Abdulla, Manas Mittal, and Scott R. Klemmer. 2007. Author
 
 Daniel Ashbrook and Thad Starner. 2010. MAGIC: a motion gesture design tool. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10). ACM, New York, NY, USA, 2159-2168. DOI=http://dx.doi.org/10.1145/1753326.1753653
 
+Jun Kato, Sean McDirmid, and Xiang Cao. 2012. DejaVu: integrated support for developing interactive camera-based programs. In Proceedings of the 25th annual ACM symposium on User interface software and technology (UIST '12). ACM, New York, NY, USA, 189-196. DOI=http://dx.doi.org/10.1145/2380116.2380142
+
 Kayur Patel, Naomi Bancroft, Steven M. Drucker, James Fogarty, Andrew J. Ko, and James Landay. 2010. Gestalt: integrated support for implementation and analysis in machine learning. In Proceedings of the 23nd annual ACM symposium on User interface software and technology (UIST '10). ACM, New York, NY, USA, 37-46. DOI=http://dx.doi.org/10.1145/1866029.1866038
 
 Shahriyar Amini and Yang Li. 2013. CrowdLearner: rapidly creating mobile recognizers using crowdsourcing. In Proceedings of the 26th annual ACM symposium on User interface software and technology (UIST '13). ACM, New York, NY, USA, 163-172. DOI=http://dx.doi.org/10.1145/2501988.2502029
