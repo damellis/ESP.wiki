@@ -19,6 +19,7 @@ Frequency Detection
 * http://www.instructables.com/id/Arduino-Pitch-Detection-Algorithm-AMDF/
 
 Beat detection / spectrum analysis in music.
+* http://dpeckett.com/beat-detection-on-the-arduino
 
 Speech detection
 * http://www.mirlab.org/conference_papers/International_Conference/Eurospeech%201997/pdf/tab/a0199.pdf)
