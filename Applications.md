@@ -8,6 +8,8 @@ Free Fall Detection
 Fall Detection
 * http://www.analog.com/library/analogdialogue/archives/43-07/fall_detector.html
 
+Jump Detection
+
 # Microphone
 
 Audio localization (directionality) using two (or more?) microphones.
