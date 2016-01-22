@@ -5,6 +5,9 @@ The BMI160 IMU has built-in step detection, no-motion detection, tap detection, 
 Free Fall Detection
 * http://cache.freescale.com/files/sensors/doc/app_note/AN3151.pdf
 
+Fall Detection
+* http://www.analog.com/library/analogdialogue/archives/43-07/fall_detector.html
+
 # Microphone
 
 Audio localization (directionality) using two (or more?) microphones.
