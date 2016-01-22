@@ -1,6 +1,6 @@
 # Accelerometer / Gyroscope / IMU
 
-The BMI160 IMU has built-in step detection, no-motion detection, tap detection, and free-fall detection. See (datasheet)[https://ae-bst.resource.bosch.com/media/products/dokumente/bmi160/BST-BMI160-DS000-07.pdf]
+The BMI160 IMU has built-in step detection, no-motion detection, tap detection, and free-fall detection. See [datasheet](https://ae-bst.resource.bosch.com/media/products/dokumente/bmi160/BST-BMI160-DS000-07.pdf)
 
 # Microphone
 
