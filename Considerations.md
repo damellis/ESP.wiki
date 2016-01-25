@@ -9,3 +9,8 @@ If you're not getting good data out of your sensors in the first place, nothing 
 
 This includes acquiring, labeling, and editing training samples. It could also include drawing on existing corpuses of data, or allowing users to share data with each other.
 
+# Configuring Pipeline
+
+Includes pre-processing, feature selection, classifier selection & tuning, etc.
+
+# Evaluation / Testing
