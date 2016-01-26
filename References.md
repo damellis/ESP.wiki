@@ -12,6 +12,8 @@ Shahriyar Amini and Yang Li. 2013. CrowdLearner: rapidly creating mobile recogni
 
 Adam Fourney and Michael Terry. 2012. PICL: portable in-circuit learner. In Proceedings of the 25th annual ACM symposium on User interface software and technology (UIST '12). ACM, New York, NY, USA, 569-578. DOI=http://dx.doi.org/10.1145/2380116.2380188
 
+Bullock, J., Momeni, A. (2015). ml.lib: Robust, Cross-platform, Open-source Machine Learning for Max and Pure Data. NIME 2015.
+
 [Microsoft Azure Learning Studio](https://studio.azureml.net)
 
 # Examples
