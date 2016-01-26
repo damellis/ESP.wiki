@@ -3,8 +3,9 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Summary](#summary)
-- [[MAGIC: A Motion Gesture Design Tool](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)](#magic-a-motion-gesture-design-toolhttpdanielashbrookcommagic-a-motion-gesture-design-tool)
-- [Quill: A Gesture Design Tool for Pen-based User Interfaces](#quill-a-gesture-design-tool-for-pen-based-user-interfaces)
+- [[MAGIC](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)](#magichttpdanielashbrookcommagic-a-motion-gesture-design-tool)
+- [[Quill](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.24.2009&rep=rep1&type=pdf)](#quillhttpciteseerxistpsueduviewdocdownloaddoi1011242009&reprep1&typepdf)
+- [[Gestalt](http://research.microsoft.com/apps/pubs/default.aspx?id=141330)](#gestalthttpresearchmicrosoftcomappspubsdefaultaspxid141330)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -15,11 +16,11 @@
 |   2001 | Quill | pen stroke    | Specialized  |
 |   2010 | MAGIC | accelerometer | DTW          |
 
-## [MAGIC: A Motion Gesture Design Tool](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)
+## [MAGIC](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)
 
 ![MAGIC User Interface](http://danielashbrook.com/wp-content/uploads/2013/05/tab-creation.png)
 
-## Quill: A Gesture Design Tool for Pen-based User Interfaces
+## [Quill](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.24.2009&rep=rep1&type=pdf)
 
 ![quill User Interface](https://dl.dropboxusercontent.com/u/4388609/quill%20UI.png)
 
@@ -39,3 +40,7 @@ To help alleviate these issues:
 However, "many participants did not understand the suggestions," going on to
 posit that perhaps they "can be made more accessible. . . by using more
 diagrams."
+
+## [Gestalt](http://research.microsoft.com/apps/pubs/default.aspx?id=141330)
+
+![Gestalt User Interface](https://dl.dropboxusercontent.com/u/4388609/gestalt.png)
