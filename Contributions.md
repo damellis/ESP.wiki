@@ -7,6 +7,9 @@ Question: what other sensor types? what can we detect?
 Question: do we first need to re-build Exemplar or MAGIC to do this?  
 Question: is there a specific domain that we can start with?
 
+One take on this is peer-to-peer repository of shared models and data.  
+Another take is an interface for tweaking and calibrating and modifying examples for your own needs.
+
 # Focusing specifically on audio recognition examples.
 
 Question: what can you actually do on a microcontroller?  
