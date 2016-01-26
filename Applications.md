@@ -33,7 +33,7 @@ Speech detection
 
 Gender Identification
 * http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1221721
-* http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=647278
+* [MATIC GENDER IDENTIFICATION OPTIMISED FOR LANGUAGE INDEPENDENCE](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=647278)
 * http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=543213
 * [Automatic Gender Classification Using the Mel Frequency Cepstrum of Neutral and Whispered Speech: a Comparative Study](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7084886) - has a good summary of previous work.
 
