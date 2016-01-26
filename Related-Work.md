@@ -44,3 +44,6 @@ diagrams."
 ## [Gestalt](http://research.microsoft.com/apps/pubs/default.aspx?id=141330)
 
 ![Gestalt User Interface](https://dl.dropboxusercontent.com/u/4388609/gestalt.png)
+
+[Kayur Dushyant Patel's thesis](http://kayur.org/papers/thesis.pdf) has more
+related interesting information.
