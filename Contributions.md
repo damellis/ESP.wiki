@@ -14,3 +14,7 @@ Another take is an interface for tweaking and calibrating and modifying examples
 
 Question: what can you actually do on a microcontroller?  
 Question: why use a microcontroller at all?
+
+# Running on Microcontrollers
+
+Part of the research is figuring out what's possible to do on a microcontroller.
