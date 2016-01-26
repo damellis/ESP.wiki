@@ -18,6 +18,8 @@ Shahriar Nirjon, Robert F. Dickerson, Philip Asare, Qiang Li, Dezhi Hong, John A
 
 [Microsoft Azure Learning Studio](https://studio.azureml.net)
 
+[ml.lib: GRT for Max and Pure Data](https://github.com/cmuartfab/ml-lib)
+
 # Examples
 
 Stephen Oney and Joel Brandt. 2012. Codelets: linking interactive documentation and example code in the editor. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '12). ACM, New York, NY, USA, 2697-2706. DOI=http://dx.doi.org/10.1145/2207676.2208664
