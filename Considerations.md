@@ -3,7 +3,9 @@
 If you're not getting good data out of your sensors in the first place, nothing else is going to do any good. This includes:
 * correct hookup / functioning sensors / etc.
 * lowering noise (and knowing what's "good enough")
-* testing response of sensor data to physical phenomenon
+* testing response of sensor data to physical phenomenon (calibration)
+
+For example, how do you calibrate a microphone? Can't necessarily ensure silence, nor know the exact volume reaching the microphone. Could try cross comparison with the microphone on the computer, but is the volume the same on both microphones? What about other characteristics (frequency response, etc)?
 
 # Managing Training Data
 
