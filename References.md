@@ -14,6 +14,8 @@ Adam Fourney and Michael Terry. 2012. PICL: portable in-circuit learner. In Proc
 
 Bullock, J., Momeni, A. (2015). ml.lib: Robust, Cross-platform, Open-source Machine Learning for Max and Pure Data. NIME 2015. https://nime2015.lsu.edu/proceedings/201/0201-paper.pdf
 
+Shahriar Nirjon, Robert F. Dickerson, Philip Asare, Qiang Li, Dezhi Hong, John A. Stankovic, Pan Hu, Guobin Shen, and Xiaofan Jiang. 2013. Auditeur: a mobile-cloud service platform for acoustic event detection on smartphones. In Proceeding of the 11th annual international conference on Mobile systems, applications, and services (MobiSys '13). ACM, New York, NY, USA, 403-416. DOI=http://dx.doi.org/10.1145/2462456.2464446
+
 [Microsoft Azure Learning Studio](https://studio.azureml.net)
 
 # Examples
