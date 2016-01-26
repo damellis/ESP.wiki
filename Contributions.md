@@ -4,7 +4,8 @@ Question: what other sensor types? what can we detect?
 
 # Enable sharing of data and models (and portability).
 
-Question: do we first need to re-build Exemplar or MAGIC to do this?
+Question: do we first need to re-build Exemplar or MAGIC to do this?  
+Question: is there a specific domain that we can start with?
 
 # Focusing specifically on audio recognition examples.
 
