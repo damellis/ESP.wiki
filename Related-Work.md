@@ -3,24 +3,29 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Summary](#summary)
-- [[MAGIC](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)](#magichttpdanielashbrookcommagic-a-motion-gesture-design-tool)
-- [[Quill](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.24.2009&rep=rep1&type=pdf)](#quillhttpciteseerxistpsueduviewdocdownloaddoi1011242009&reprep1&typepdf)
-- [[Gestalt](http://research.microsoft.com/apps/pubs/default.aspx?id=141330)](#gestalthttpresearchmicrosoftcomappspubsdefaultaspxid141330)
+- [MAGIC](#magic)
+- [Quill](#quill)
+- [Gestalt](#gestalt)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Summary
 
-|   Year | Paper | Sensor        | ML Algorithm |
-| :----: | :---: | :---:         | :---:        |
-|   2001 | Quill | pen stroke    | Specialized  |
-|   2010 | MAGIC | accelerometer | DTW          |
+|   Year | Paper   | Input         | ML Algorithm |
+| :----: | :---:   | :---:         | :---:        |
+|   2001 | Quill   | pen strokes   | Specialized  |
+|   2010 | MAGIC   | accelerometer | DTW          |
+|   2010 | Gestalt | texts, pen    | General      |
 
-## [MAGIC](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)
+## MAGIC
+
+- [Author's webpage](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)
 
 ![MAGIC User Interface](http://danielashbrook.com/wp-content/uploads/2013/05/tab-creation.png)
 
-## [Quill](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.24.2009&rep=rep1&type=pdf)
+## Quill
+
+- [Paper link](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.24.2009&rep=rep1&type=pdf)
 
 ![quill User Interface](https://dl.dropboxusercontent.com/u/4388609/quill%20UI.png)
 
@@ -41,9 +46,12 @@ However, "many participants did not understand the suggestions," going on to
 posit that perhaps they "can be made more accessible. . . by using more
 diagrams."
 
-## [Gestalt](http://research.microsoft.com/apps/pubs/default.aspx?id=141330)
+## Gestalt
+
+- [Gestalt MSR page](http://research.microsoft.com/apps/pubs/default.aspx?id=141330)
+- [Kayur Dushyant Patel's thesis](http://kayur.org/papers/thesis.pdf) has more
+related interesting information.
+- [UIST video](http://uist.acm.org/archive/videos/2010/p37-patel.mp4) is more
+visual (has an example of how to us Gestalt).
 
 ![Gestalt User Interface](https://dl.dropboxusercontent.com/u/4388609/gestalt.png)
-
-[Kayur Dushyant Patel's thesis](http://kayur.org/papers/thesis.pdf) has more
-related interesting information.
