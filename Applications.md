@@ -36,6 +36,7 @@ Gender Identification
 
 Gunshot Detection
 * http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5620932
+* http://dl.acm.org/citation.cfm?id=2736143
 
 # Optical Sensing
 
