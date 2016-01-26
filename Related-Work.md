@@ -1,7 +1,7 @@
 
 ## Quill: a Gesture Design Tool for Pen-based User Interfaces
 
-![quill User Interface](https://www.dropbox.com/s/jcdfvahoiqizd5l/quill%20UI.png?dl=0)
+![quill User Interface](https://dl.dropboxusercontent.com/u/4388609/quill%20UI.png)
 `quill` supports gesture creation by example, and offers automated advice on improving the gestures.
 
 Lesson Learned:
