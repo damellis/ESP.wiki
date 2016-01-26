@@ -34,6 +34,9 @@ Speech detection
 Gender Identification
 * http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1221721
 
+Gunshot Detection
+* http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5620932
+
 # Optical Sensing
 
 Liquid recognition (from Interactive Device Design)
