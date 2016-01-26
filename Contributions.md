@@ -8,3 +8,5 @@ Question: do we first need to re-build Exemplar or MAGIC to do this?
 
 # Focusing specifically on audio recognition examples.
 
+Question: what can you actually do on a microcontroller?  
+Question: why use a microcontroller at all?
