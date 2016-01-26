@@ -45,6 +45,7 @@ Irina Diaconita, Andreas Reinhardt, Delphine Christin, and Christoph Rensing. 20
 # Optical Sensing
 
 Liquid recognition (from Interactive Device Design)
+* http://sean-c.com/drinke.html
 
 # Pressure Sensing
 
