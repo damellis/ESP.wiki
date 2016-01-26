@@ -47,6 +47,8 @@ Irina Diaconita, Andreas Reinhardt, Delphine Christin, and Christoph Rensing. 20
 Liquid recognition (from Interactive Device Design)
 * http://sean-c.com/drinke.html
 
+Or, more generally, recognizing objects using a color sensor
+
 # Pressure Sensing
 
 Hand gesture recognition (Artem's paper)
