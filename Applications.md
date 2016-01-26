@@ -10,6 +10,8 @@ Fall Detection
 
 Jump Detection
 
+Activity Recognition
+
 Gesture Recognition (using DTW)
 * Exemplar
 * MAGIC
@@ -31,3 +33,16 @@ Speech detection
 
 Gender Identification
 * http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1221721
+
+# Optical Sensing
+
+Liquid recognition (from Interactive Device Design)
+
+# Pressure Sensing
+
+Hand gesture recognition (Artem's paper)
+
+# Electrode / Capacitive Sensing
+
+Detecting who's sitting in a chair (fab class project)
+Detecting posture.
