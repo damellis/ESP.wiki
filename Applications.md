@@ -10,6 +10,10 @@ Fall Detection
 
 Jump Detection
 
+Gesture Recognition (using DTW)
+* Exemplar
+* MAGIC
+
 # Microphone
 
 Audio localization (directionality) using two (or more?) microphones.
