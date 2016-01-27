@@ -15,4 +15,9 @@ This includes acquiring, labeling, and editing training samples. It could also i
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
 
+e.g. speed vs. accuracy  
+false positive vs. false negative  
+
+Marking up example so that we know which parameters people should be able to tweak and what they do.
+
 # Evaluation / Testing
