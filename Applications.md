@@ -20,6 +20,8 @@ Gesture Recognition (using DTW), Wii-like
 
 Audio localization (directionality) using two (or more?) microphones.
 
+Chris Harrison: scratch detection, touching phone w/ fingertip vs. knuckle
+
 Frequency Detection
 * http://www.instructables.com/id/Arduino-Frequency-Detection/
 * http://www.instructables.com/id/Arduino-Pitch-Detection-Algorithm-AMDF/
