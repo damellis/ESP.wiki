@@ -16,6 +16,8 @@ Bullock, J., Momeni, A. (2015). ml.lib: Robust, Cross-platform, Open-source Mach
 
 Shahriar Nirjon, Robert F. Dickerson, Philip Asare, Qiang Li, Dezhi Hong, John A. Stankovic, Pan Hu, Guobin Shen, and Xiaofan Jiang. 2013. Auditeur: a mobile-cloud service platform for acoustic event detection on smartphones. In Proceeding of the 11th annual international conference on Mobile systems, applications, and services (MobiSys '13). ACM, New York, NY, USA, 403-416. DOI=http://dx.doi.org/10.1145/2462456.2464446
 
+Designing for Effective End-User Interaction with Machine Learning, Salem Amershi, dissertation, University of Washington 2012: http://research.microsoft.com/en-us/um/people/samershi/papers/amershi_Dissertation_2012.pdf
+
 [Microsoft Azure Learning Studio](https://studio.azureml.net)
 
 [ml.lib: GRT for Max and Pure Data](https://github.com/cmuartfab/ml-lib)
