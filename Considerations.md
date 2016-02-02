@@ -21,3 +21,5 @@ false positive vs. false negative
 Marking up example so that we know which parameters people should be able to tweak and what they do.
 
 # Evaluation / Testing
+
+How do I know if it's working? How do I know what's not working?
