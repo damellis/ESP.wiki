@@ -38,3 +38,5 @@ Shielding from unnecessarily complexity, explaining the steps required.
 Are we trying to teach people? Or just get their projects working?
 Helping people think through how to get something to work.  
 Have to build those things into the workflow of the interface.
+
+What's the insight we add by making this accessible to new audiences? Define pain points. Show how those are resolved by our system / examples.
