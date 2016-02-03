@@ -7,9 +7,21 @@ If you're not getting good data out of your sensors in the first place, nothing 
 
 For example, how do you calibrate a microphone? Can't necessarily ensure silence, nor know the exact volume reaching the microphone. Could try cross comparison with the microphone on the computer, but is the volume the same on both microphones? What about other characteristics (frequency response, etc)?
 
+Giving person that creates the tool a markup language to provide instructions (script) to user for collecting calibration data. Ability to collect and save the resulting data into specific places.
+
+Sharing physical test samples, not just test data. Physical calibration? What references can we use? Include instructions for use. 
+
+Can we distinguish different data from bad data? (e.g. different values from just noise). Estimating signal to noise ratio based on some specific training examples. When is training even worth doing? 
+
 # Managing Training Data
 
 This includes acquiring, labeling, and editing training samples. It could also include drawing on existing corpuses of data, or allowing users to share data with each other.
+
+Functions to automatically split into testing and training. 
+
+How do we encourage people to collect training data that covers a wide range of use cases? 
+
+Providing different takes on training data, e.g. this data covers this lighting condition, or this data seems to work best with your test data. 
 
 # Configuring Pipeline
 
@@ -18,6 +30,8 @@ Includes pre-processing, feature selection, classifier selection & tuning, etc.
 e.g. speed vs. accuracy  
 false positive vs. false negative  
 
+Which knobs can the system tune automatically to improve accuracy? Which do the user need to decide?
+
 Marking up example so that we know which parameters people should be able to tweak and what they do.
 
 What about cases where there's no machine learning algorithm? Just signal processing. There might still be some interesting things to do.
@@ -25,3 +39,5 @@ What about cases where there's no machine learning algorithm? Just signal proces
 # Evaluation / Testing
 
 How do I know if it's working? How do I know what's not working?
+
+Expected accuracy shared with examples. So you know what's feasible. 
