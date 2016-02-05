@@ -17,6 +17,12 @@
 |   2010 | MAGIC   | accelerometer | DTW          |
 |   2010 | Gestalt | texts, pen    | General      |
 
+## Exemplar
+
+= [Paper link](http://dx.doi.org/10.1145/1240624.1240646)
+
+![Exemplar](https://cloud.githubusercontent.com/assets/405058/12861928/dc628c4c-cc1b-11e5-9cdd-ecdb508aa075.png)
+
 ## MAGIC
 
 - [Author's webpage](http://danielashbrook.com/magic-a-motion-gesture-design-tool/)
