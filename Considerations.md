@@ -44,7 +44,7 @@ How do I know if it's working? How do I know what's not working?
 
 Expected accuracy shared with examples. So you know what's feasible. 
 
-# Integration Into Larger Projects
+# Integration Into Project
 
 How does this work? Do you integrate the machine learning pipeline into an Arduino program that's compiled and loaded onto your board? Does the prediction happen on the computer, with input streaming from and predictions streaming to the Arduino? 
 
