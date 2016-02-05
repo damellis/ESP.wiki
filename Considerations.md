@@ -27,10 +27,12 @@ Providing different takes on training data, e.g. this data covers this lighting 
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
 
-e.g. speed vs. accuracy  
-false positive vs. false negative  
+What, if anything, needs to be specified in code? How much can we include in the GUI? Can we make the GUI able to accept small bits of code?
 
 Which knobs can the system tune automatically to improve accuracy? Which do the user need to decide?
+
+e.g. speed vs. accuracy  
+false positive vs. false negative  
 
 Marking up example so that we know which parameters people should be able to tweak and what they do.
 
