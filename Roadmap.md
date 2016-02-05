@@ -17,4 +17,4 @@
 
 ## Integration Into Larger Interactive Project
 * Continue port of GRT to Arduino boards.
-* Explore alternative frameworks / setups (Arduino tethered to a computer, Raspberry Pi, etc).
+* Explore alternative frameworks / setups (e.g. streaming predictions from computer to Arduino or other programs, C++ program running on a Raspberry Pi, etc).
