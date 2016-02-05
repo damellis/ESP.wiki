@@ -12,3 +12,5 @@
 * Scoring pipeline according to test data.
 
 ## Example Sharing / Pipeline Tuning
+* Way to tune particular pipeline parameters in GUI.
+* Scoring test data across multiple pipeline configurations.
