@@ -46,6 +46,6 @@ Expected accuracy shared with examples. So you know what's feasible.
 
 # Integration Into Project
 
-How does this work? Do you integrate the machine learning pipeline into an Arduino program that's compiled and loaded onto your board? Does the prediction happen on the computer, with input streaming from and predictions streaming to the Arduino? 
+How does this work? Do you integrate the machine learning pipeline into an Arduino program that's compiled and loaded onto your board? Is the logic specified on the Arduino, with prediction happening on the computer, with input streaming from and predictions streaming to the Arduino? 
 
 Or do you write all the logic on the computer, with just sensors input and actuator outputs going from/to an Arduino? Or just write everything on a Raspberry Pi? In either case, in what programming language / framework do you write your system code?
