@@ -14,3 +14,7 @@
 ## Example Sharing / Pipeline Tuning
 * Way to tune particular pipeline parameters in GUI.
 * Scoring test data across multiple pipeline configurations.
+
+## Integration Into Larger Interactive Project
+* Continue port of GRT to Arduino boards.
+* Explore alternative frameworks / setups (Arduino tethered to a computer, Raspberry Pi, etc).
