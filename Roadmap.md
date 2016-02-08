@@ -1,8 +1,8 @@
 ## Basic Functionality for Full Training and Prediction Workflow
 
-* Show prediction probabilities for each class.
-* Multiple training data samples per class.
-* Way to save and load training data.
+* ~~Show prediction probabilities for each class.~~
+* ~~Multiple training data samples per class.~~
+* ~~Way to save and load training data.~~
 * Post-processing modules.
 
 ## Evaluation / Testing
