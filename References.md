@@ -26,6 +26,8 @@ Designing for Effective End-User Interaction with Machine Learning, Salem Amersh
 
 Stephen Oney and Joel Brandt. 2012. Codelets: linking interactive documentation and example code in the editor. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '12). ACM, New York, NY, USA, 2697-2706. DOI=http://dx.doi.org/10.1145/2207676.2208664
 
+Björn Hartmann, Loren Yu, Abel Allison, Yeonsoo Yang, and Scott R. Klemmer. 2008. Design as exploration: creating interface alternatives through parallel authoring and runtime tuning. In Proceedings of the 21st annual ACM symposium on User interface software and technology (UIST '08). ACM, New York, NY, USA, 91-100. DOI=http://dx.doi.org/10.1145/1449715.1449732
+
 # Software
 
 [Microsoft Azure Learning Studio](https://studio.azureml.net)
