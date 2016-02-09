@@ -31,8 +31,8 @@ What, if anything, needs to be specified in code? How much can we include in the
 
 Which knobs can the system tune automatically to improve accuracy? Which do the user need to decide?
 
-e.g. speed vs. accuracy  
-false positive vs. false negative  
+* speed vs. accuracy (post-processing modules)
+* false positive vs. false negative (null rejection)
 
 Marking up example so that we know which parameters people should be able to tweak and what they do.
 
