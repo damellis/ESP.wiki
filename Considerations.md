@@ -13,6 +13,8 @@ Sharing physical test samples, not just test data. Physical calibration? What re
 
 Can we distinguish different data from bad data? (e.g. different values from just noise). Estimating signal to noise ratio based on some specific training examples. When is training even worth doing? 
 
+Example: accelerometer. Using data from the accelerometer lying still on a flat surface, we could determine the 0g and 1g values (i.e. the range of data) along with an estimate of the noise.
+
 # Managing Training Data
 
 This includes acquiring, labeling, and editing training samples. It could also include drawing on existing corpuses of data, or allowing users to share data with each other.
