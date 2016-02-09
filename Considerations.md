@@ -21,7 +21,7 @@ This includes acquiring, labeling, and editing training samples. It could also i
 
 Functions to automatically split into testing and training. 
 
-How do we encourage people to collect training data that covers a wide range of use cases? Part of the answer may be making it easy to add new training data when you find that your class isn't being recognized.
+How do we encourage people to collect training data that covers a wide range of use cases? Part of the answer may be making it easy to add new training data when you find that a class isn't being recognized.
 
 Providing different takes on training data, e.g. this data covers this lighting condition, or this data seems to work best with your test data. 
 
