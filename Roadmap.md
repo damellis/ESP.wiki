@@ -3,7 +3,8 @@
 * ~~Show prediction probabilities for each class.~~
 * ~~Multiple training data samples per class.~~
 * ~~Way to save and load training data.~~
-* Post-processing modules.
+* ~~Post-processing modules.~~
+* Navigating between, deleting, re-labeling, and editing training samples.
 
 ## Evaluation / Testing
 
