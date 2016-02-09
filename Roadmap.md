@@ -8,9 +8,8 @@
 
 ## Evaluation / Testing
 
-* Ability to partition test data from training data.
-* Ability to collect additional test data.
-* Scoring pipeline according to test data.
+* Scoring pipeline and training data using K-folds validation.
+* Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared).
 
 ## Example Sharing / Pipeline Tuning
 * Way to tune particular pipeline parameters in GUI.
