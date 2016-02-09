@@ -20,4 +20,5 @@
 
 ## Integration Into Larger Interactive Project
 * Continue port of GRT to Arduino boards.
+* Means of streaming predictions from our software back to an Arduino.
 * Explore alternative frameworks / setups (e.g. streaming predictions from computer to Arduino or other programs, C++ program running on a Raspberry Pi, etc).
