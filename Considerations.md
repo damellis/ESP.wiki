@@ -15,7 +15,7 @@ Sharing physical test samples, not just test data. Physical calibration? What re
 
 Example author can share calibration data as a baseline for others, even if it's not quite right (e.g. resting humidity, which might be somewhat different from place to place but at least someone's else values are a baseline).
 
-Can we distinguish different data from bad data? (e.g. different values from just noise). Estimating signal to noise ratio based on some specific training examples. When is training even worth doing? 
+Can we distinguish different data from bad data? (e.g. different values from just noise). Estimating signal to noise ratio based on some specific training examples. When is training even worth doing?  Detecting clipping (e.g. maximum being held too long or happening too often)?  Can example author write detectors for bad data as well as calibrators (e.g. saturating an FSR, noise on a microphone)?
 
 Example: accelerometer. Using data from the accelerometer lying still on a flat surface, we could determine the 0g and 1g values (i.e. the range of data) along with an estimate of the noise. What about different sample rates (e.g. based on different baud rates between Arduino and computer)? Need temporal normalization.
 
@@ -32,6 +32,10 @@ Functions to automatically split into testing and training.
 How do we encourage people to collect training data that covers a wide range of use cases? Part of the answer may be making it easy to add new training data when you find that a class isn't being recognized.
 
 Providing different takes on training data, e.g. this data covers this lighting condition, or this data seems to work best with your test data. 
+
+Handling temporal data: need to edit individual samples, show multiple samples.
+
+Instantaneous data: do we need a way to edit or remove individual data points within a sample?
 
 # Configuring Pipeline
 
