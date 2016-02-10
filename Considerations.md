@@ -39,7 +39,7 @@ Includes pre-processing, feature selection, classifier selection & tuning, etc.
 
 What, if anything, needs to be specified in code? How much can we include in the GUI? Can we make the GUI able to accept small bits of code?
 
-Which knobs can the system tune automatically to improve accuracy? Which do the user need to decide?
+Which knobs can the system tune automatically to improve accuracy? Which do the user need to decide? Maybe the example author provides a default (generally good value) but the user can tune it?
 
 * speed vs. accuracy (post-processing modules)
 * false positive vs. false negative (null rejection)
@@ -53,6 +53,8 @@ What about cases where there's no machine learning algorithm? Just signal proces
 How do I know if it's working? How do I know what's not working?
 
 Expected accuracy shared with examples. So you know what's feasible. 
+
+How do I evaluate false positives vs. false negatives? The user probably wants to specify false positives / false negatives and have the thresholds (or whatever) determined automatically. Or maybe we just make it easy to see how the false positives and false negatives change as you tune the thresholds. 
 
 # Integration Into Project
 
