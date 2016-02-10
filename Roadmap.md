@@ -16,6 +16,7 @@
 * Scoring test data across multiple pipeline configurations.
 * Way to specify calibration samples to be collected by example user.
 * Way to specify desirable qualities of data collected in calibration samples.
+* Need to consider temporal normalization not just values.
 
 ## Integration Into Larger Interactive Project
 * Continue port of GRT to Arduino boards.
