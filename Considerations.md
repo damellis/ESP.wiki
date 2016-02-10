@@ -7,6 +7,8 @@ If you're not getting good data out of your sensors in the first place, nothing 
 
 For example, how do you calibrate a microphone? Can't necessarily ensure silence, nor know the exact volume reaching the microphone. Could try cross comparison with the microphone on the computer, but is the volume the same on both microphones? What about other characteristics (frequency response, etc)?
 
+Might need to use both actual calibration data collected by the user and "magic numbers" from datasheets or elsewhere.
+
 Giving person that creates the tool a markup language to provide instructions (script) to user for collecting calibration data. Ability to collect and save the resulting data into specific places.
 
 Sharing physical test samples, not just test data. Physical calibration? What references can we use? Include instructions for use. 
