@@ -5,6 +5,7 @@
 * ~~Way to save and load training data.~~
 * ~~Post-processing modules.~~
 * Navigating between, deleting, re-labeling, and editing training samples.
+* Temporal normalization (although maybe we can leave this until later).
 
 ## Evaluation / Testing
 
