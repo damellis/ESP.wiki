@@ -1,4 +1,13 @@
-# Accelerometer / Gyroscope / IMU
+# Our Demo Applications
+
+* Detecting static postures using an accelerometer.
+* Detecting objects using a color sensor.
+* Detecting frequency-based sounds using a microphone.
+* To add: detecting temporal gestures using an accelerometer.
+
+# Other Possibilities
+
+## Accelerometer / Gyroscope / IMU
 
 The BMI160 IMU has built-in step detection, no-motion detection, tap detection, and free-fall detection. See [datasheet](https://ae-bst.resource.bosch.com/media/products/dokumente/bmi160/BST-BMI160-DS000-07.pdf)
 
@@ -16,7 +25,7 @@ Gesture Recognition (using DTW), Wii-like
 * Exemplar
 * MAGIC
 
-# Microphone
+## Microphone
 
 Audio localization (directionality) using two (or more?) microphones.
 
@@ -49,18 +58,18 @@ Ring-Tone Detection
 
 Irina Diaconita, Andreas Reinhardt, Delphine Christin, and Christoph Rensing. 2014. Bleep bleep!: determining smartphone locations by opportunistically recording notification sounds. In Proceedings of the 11th International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MOBIQUITOUS '14). ICST (Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering), ICST, Brussels, Belgium, Belgium, 110-119. DOI=http://dx.doi.org/10.4108/icst.mobiquitous.2014.258035
 
-# Optical Sensing
+## Optical Sensing
 
 Liquid recognition (from Interactive Device Design)
 * http://sean-c.com/drinke.html
 
 Or, more generally, recognizing objects using a color sensor
 
-# Pressure Sensing
+## Pressure Sensing
 
 Hand gesture recognition (Artem's paper)
 
-# Electrode / Capacitive Sensing
+## Electrode / Capacitive Sensing
 
 Detecting who's sitting in a chair (fab class project)
 Detecting posture.
