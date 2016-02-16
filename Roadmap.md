@@ -5,7 +5,6 @@
 * ~~Way to save and load training data.~~
 * ~~Post-processing modules.~~
 * Navigating between, deleting, re-labeling, and editing training samples.
-* Temporal normalization (although maybe we can leave this until later).
 
 ## Evaluation / Testing
 
@@ -23,3 +22,8 @@
 * Continue port of GRT to Arduino boards.
 * Means of streaming predictions from our software back to an Arduino.
 * Explore alternative frameworks / setups (e.g. streaming predictions from computer to Arduino or other programs, C++ program running on a Raspberry Pi, etc).
+
+## Refinements (i.e. things we're punting for the initial prototype)
+* Temporal normalization.
+* Variable numbers of classes.
+* Ability to display arbitrary samples (from the same or different classes) side-by-side.
