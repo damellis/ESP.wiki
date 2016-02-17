@@ -4,7 +4,7 @@
 * ~~Multiple training data samples per class.~~
 * ~~Way to save and load training data.~~
 * ~~Post-processing modules.~~
-* Navigating between, deleting, re-labeling, and editing training samples.
+* Navigating between, deleting, naming, and trimming training samples.
 
 ## Evaluation / Testing
 
@@ -27,3 +27,4 @@
 * Temporal normalization.
 * Variable numbers of classes.
 * Ability to display arbitrary samples (from the same or different classes) side-by-side.
+* Relabeling samples.
