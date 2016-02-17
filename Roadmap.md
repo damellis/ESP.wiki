@@ -5,6 +5,7 @@
 * ~~Way to save and load training data.~~
 * ~~Post-processing modules.~~
 * Navigating between, deleting, naming, and trimming training samples.
+* Highlight predictions in the live input data stream.
 
 ## Evaluation / Testing
 
