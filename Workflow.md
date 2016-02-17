@@ -20,4 +20,6 @@
     * Add to circuit
     * Modify Arduino code
 
+![User Workflow](https://drive.google.com/file/d/0Bwv_OUxSyfU1ODduMWNCMGxyRzA/view?usp=sharing)
+
 # Example Author Workflow
