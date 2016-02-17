@@ -20,6 +20,6 @@
     * Add to circuit
     * Modify Arduino code
 
-![User Flowchart](https://www.dropbox.com/s/40v32054nw8j9m4/userWorkflow.png)
+![User Flowchart](https://dl.dropboxusercontent.com/s/40v32054nw8j9m4/userWorkflow.png?dl=0)
 
 # Example Author Workflow
