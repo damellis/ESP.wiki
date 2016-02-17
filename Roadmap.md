@@ -8,15 +8,15 @@
 
 ## Evaluation / Testing
 
-* Scoring pipeline and training data using K-folds validation.
-* Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared).
+* Validating model itself: Scoring pipeline and training data using K-folds validation.
+* End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.
 
 ## Example Sharing / Pipeline Tuning
-* Way to tune particular pipeline parameters in GUI.
-* Scoring test data across multiple pipeline configurations.
 * Way to specify calibration samples to be collected by example user.
 * Way to specify desirable qualities of data collected in calibration samples.
-* Need to consider temporal normalization not just values.
+* Way to tune post-processing parameters in GUI and visualize results. 
+* Way to tune pre-processing or classifier parameters in GUI.
+* Scoring test data across multiple pipeline configurations.
 
 ## Integration Into Larger Interactive Project
 * Continue port of GRT to Arduino boards.
@@ -24,7 +24,7 @@
 * Explore alternative frameworks / setups (e.g. streaming predictions from computer to Arduino or other programs, C++ program running on a Raspberry Pi, etc).
 
 ## Refinements (i.e. things we're punting for the initial prototype)
-* Temporal normalization.
+* Need to consider temporal normalization not just values.
 * Variable numbers of classes.
 * Ability to display arbitrary samples (from the same or different classes) side-by-side.
 * Relabeling samples.
