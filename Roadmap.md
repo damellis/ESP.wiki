@@ -8,15 +8,19 @@
 * ~~Relabel training samples.~~
 * ~~Highlight predictions in the live input data stream.~~
 
+## Example Sharing and Calibration
+
+* Way to specify calibration samples to be collected by example user.
+* Way to specify desirable qualities of data collected in calibration samples.
+* Way to tune post-processing parameters in GUI and visualize results.
+
 ## Evaluation / Testing
 
 * Validating model itself: Scoring pipeline and training data using K-folds validation.
 * End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.
 
-## Example Sharing / Pipeline Tuning
-* Way to specify calibration samples to be collected by example user.
-* Way to specify desirable qualities of data collected in calibration samples.
-* Way to tune post-processing parameters in GUI and visualize results. 
+## Pipeline Tuning
+
 * Way to tune pre-processing or classifier parameters in GUI.
 * Scoring test data across multiple pipeline configurations.
 
