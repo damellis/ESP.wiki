@@ -8,6 +8,12 @@
 * ~~Relabel training samples.~~
 * ~~Highlight predictions in the live input data stream.~~
 
+## Example Application Development and Pilot User Testing
+
+* Develop a few reasonable example applications.
+* Fix any obvious bugs that crop up in the process.
+* Try the system with a few people and collect feedback.
+
 ## Example Sharing and Calibration
 
 * Way to specify calibration samples to be collected by example user.
