@@ -12,6 +12,7 @@
 
 * Develop a few reasonable example applications.
 * Fix any obvious bugs that crop up in the process.
+* Publish our system and examples somewhere for people to download (w/ instructions?)
 * Try the system with a few people and collect feedback.
 
 ## Example Sharing and Calibration
