@@ -13,7 +13,15 @@
 * Develop a few reasonable example applications.
 * Fix any obvious bugs that crop up in the process.
 * Publish our system and examples somewhere for people to download (w/ instructions?)
-* Try the system with a few people and collect feedback.
+
+## Pilot User Testing
+
+* Try the system with a few people and collect feedback 
+* 5 people w/ the three of us present, asking people to modify one of our examples
+* Example applications (e.g. video game controller). Can we generate mock keyboard events?
+* Using our laptops? Or making people install Xcode?
+* Arduino boards + sensors: 
+* We don't support regression yet, so pick example applications appropriately.
 
 ## Example Sharing and Calibration
 
