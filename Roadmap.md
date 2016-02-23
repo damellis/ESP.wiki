@@ -22,6 +22,7 @@
 * Using our laptops? Or making people install Xcode?
 * Arduino boards + sensors: 
 * We don't support regression yet, so pick example applications appropriately.
+* Target the week of March 7 to 11th.
 
 ## Example Sharing and Calibration
 
