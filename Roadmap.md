@@ -23,6 +23,12 @@
 * Arduino boards + sensors: 
 * We don't support regression yet, so pick example applications appropriately.
 * Target the week of March 7 to 11th.
+* Questions to ask: do you think this worked as well for you as for the author of this example? 
+* What would make people look at the code and how do they know what's possible to change? Do we want a task that forces people to change the code (e.g. change the classifier)? What about a task that offers people multiple examples and asks them to figure out which one to use? 
+* How do we help people know what to tune in the code and how to do it? (Since we don't have parameter tuning in the GUI.)
+* Maybe one task where user replicates / rebuilds example. Another where they have to create an application by first choosing from different examples.
+* Need feedback on how to help people modify examples, not just on how the UI works. 
+
 
 ## Example Sharing and Calibration
 
