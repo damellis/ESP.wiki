@@ -18,7 +18,7 @@
 
 * Try the system with a few people and collect feedback 
 * 5 people w/ the three of us present, asking people to modify one of our examples
-* Example applications (e.g. video game controller). Can we generate mock keyboard events?
+* Example applications (e.g. video game controller). Generate mock keyboard events as control commands.
 * Using our laptops? Or making people install Xcode?
 * Arduino boards + sensors: 
 * We don't support regression yet, so pick example applications appropriately.
