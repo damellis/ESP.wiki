@@ -50,3 +50,4 @@
 * Variable numbers of classes.
 * Ability to display arbitrary samples (from the same or different classes) side-by-side.
 * Relabeling samples.
+* Means of packaging up code and data into a single file.
