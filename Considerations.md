@@ -37,6 +37,8 @@ Handling temporal data: need to edit individual samples, show multiple samples.
 
 Instantaneous data: do we need a way to edit or remove individual data points within a sample?
 
+Don't need to recollect training data when you modify the pipeline. What do we want to show the user?
+
 # Configuring Pipeline
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
@@ -60,8 +62,12 @@ Expected accuracy shared with examples. So you know what's feasible.
 
 How do I evaluate false positives vs. false negatives? The user probably wants to specify false positives / false negatives and have the thresholds (or whatever) determined automatically. Or maybe we just make it easy to see how the false positives and false negatives change as you tune the thresholds. 
 
+Do you want to throw away an outlier because it's wrong or keep it because it's an important different version of the thing you're trying to recognize? How do people know?
+
 # Integration Into Project
 
 How does this work? Do you integrate the machine learning pipeline into an Arduino program that's compiled and loaded onto your board? Is the logic specified on the Arduino, with prediction happening on the computer, with input streaming from and predictions streaming to the Arduino? 
 
 Or do you write all the logic on the computer, with just sensors input and actuator outputs going from/to an Arduino? Or just write everything on a Raspberry Pi? In either case, in what programming language / framework do you write your system code?
+
+Injecting key presses: games may get too hard if you play with bodily motions (w/ recognizer that's not perfect). Also key repeat may matter in ways that are difficult to simulate. May want to look into Processing games that we can tweak to make appropriately challenging / playable. 
