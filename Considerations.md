@@ -33,11 +33,13 @@ How do we encourage people to collect training data that covers a wide range of 
 
 Providing different takes on training data, e.g. this data covers this lighting condition, or this data seems to work best with your test data. 
 
+Should we also provide a way to view the features derived from each training sample? (And pre-processing, etc.)
+
 Handling temporal data: need to edit individual samples, show multiple samples.
 
 Instantaneous data: do we need a way to edit or remove individual data points within a sample?
 
-Don't need to recollect training data when you modify the pipeline. What do we want to show the user?
+Don't need to recollect training data when you modify the pipeline.
 
 # Configuring Pipeline
 
