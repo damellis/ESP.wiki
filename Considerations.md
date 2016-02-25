@@ -41,6 +41,8 @@ Instantaneous data: do we need a way to edit or remove individual data points wi
 
 Don't need to recollect training data when you modify the pipeline.
 
+Matching new training data to existing training data? Can we auto-suggest a class that your new sample might belong to?
+
 # Configuring Pipeline
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
@@ -55,6 +57,8 @@ Which knobs can the system tune automatically to improve accuracy? Which do the 
 Marking up example so that we know which parameters people should be able to tweak and what they do.
 
 What about cases where there's no machine learning algorithm? Just signal processing. There might still be some interesting things to do.
+
+Can we stick with using algorithms whose "knobs" are more easily described to an end-user?
 
 # Evaluation / Testing
 
