@@ -71,5 +71,7 @@ Hand gesture recognition (Artem's paper)
 
 ## Electrode / Capacitive Sensing
 
+Grasp recognition: Brandon T. Taylor and V. Michael Bove, Jr.. 2009. Graspables: grasp-recognition as a user interface. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '09). ACM, New York, NY, USA, 917-926. DOI=http://dx.doi.org/10.1145/1518701.1518842
+
 Detecting who's sitting in a chair (fab class project)
 Detecting posture.
