@@ -72,6 +72,8 @@ Do you want to throw away an outlier because it's wrong or keep it because it's 
 
 What is the analysis process when training is slow? You might want to save multiple trained versions of the pipeline so you can compare them without retraining.
 
+Might need to allow the user to specify parts of the test data to ignore (e.g. transition between two states where I don't really care what the system predicts). 
+
 # Integration Into Project
 
 How does this work? Do you integrate the machine learning pipeline into an Arduino program that's compiled and loaded onto your board? Is the logic specified on the Arduino, with prediction happening on the computer, with input streaming from and predictions streaming to the Arduino? 
