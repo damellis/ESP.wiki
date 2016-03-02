@@ -72,7 +72,7 @@ Do you want to throw away an outlier because it's wrong or keep it because it's 
 
 What is the analysis process when training is slow? You might want to save multiple trained versions of the pipeline so you can compare them without retraining.
 
-Might need to allow the user to specify parts of the test data to ignore (e.g. transition between two states where I don't really care what the system predicts). 
+Might need to allow the user to specify parts of the test data to ignore (e.g. transition between two states where I don't really care what the system predicts). More generally, how does the user specify expected classifications? This is likely to be different for static vs. temporal classifiers.
 
 How do we visualize features with different scales / units? Do we need a way to specify which units go with which features?
 
