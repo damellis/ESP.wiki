@@ -17,8 +17,7 @@
 ## Example Sharing and Calibration
 
 * Way to specify calibration samples to be collected by example user.
-* Way to specify desirable qualities of data collected in calibration samples.
-* Way to tune post-processing parameters in GUI and visualize results.
+* Way to specify desirable qualities of data collected in evaluation samples.
 
 ## Evaluation / Testing
 
@@ -27,6 +26,7 @@
 
 ## Pipeline Tuning
 
+* Way to tune post-processing parameters in GUI and visualize results.
 * Way to tune pre-processing or classifier parameters in GUI.
 * Scoring test data across multiple pipeline configurations.
 
