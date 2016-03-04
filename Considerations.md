@@ -53,6 +53,8 @@ What, if anything, needs to be specified in code? How much can we include in the
 
 Which knobs can the system tune automatically to improve accuracy? Which do the user need to decide? Maybe the example author provides a default (generally good value) but the user can tune it?
 
+How do we help people know what classifiers they might use? Documentation that explains the trade-offs?
+
 * speed vs. accuracy (post-processing modules)
 * false positive vs. false negative (null rejection)
 
