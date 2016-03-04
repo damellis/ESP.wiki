@@ -14,7 +14,6 @@
 * Fix any obvious bugs that crop up in the process.
 * Publish our system and examples somewhere for people to download (w/ instructions?)
 
-
 ## Example Sharing and Calibration
 
 * Way to specify calibration samples to be collected by example user.
@@ -23,8 +22,8 @@
 
 ## Evaluation / Testing
 
-* Validating model itself: Scoring pipeline and training data using K-folds validation.
 * End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.
+* Validating model itself: Scoring pipeline and training data using K-folds validation.
 
 ## Pipeline Tuning
 
