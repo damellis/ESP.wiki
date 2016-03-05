@@ -75,3 +75,5 @@ Grasp recognition: Brandon T. Taylor and V. Michael Bove, Jr.. 2009. Graspables:
 
 Detecting who's sitting in a chair (fab class project)
 Detecting posture.
+
+Touché: swept frequency capacitive sensing.
