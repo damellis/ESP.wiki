@@ -76,4 +76,4 @@ Grasp recognition: Brandon T. Taylor and V. Michael Bove, Jr.. 2009. Graspables:
 Detecting who's sitting in a chair (fab class project)
 Detecting posture.
 
-Touché: swept frequency capacitive sensing.
+Munehiko Sato, Ivan Poupyrev, and Chris Harrison. 2012. Touché: enhancing touch interaction on humans, screens, liquids, and everyday objects. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '12). ACM, New York, NY, USA, 483-492. DOI=http://dx.doi.org/10.1145/2207676.2207743
