@@ -19,17 +19,20 @@ Pre-Requisites (Participants)
 * Install Xcode, Arduino (if participants are using their own computers)
 
 Workshop Steps
-* Need to explain what the project is, what machine learning is, at a high level.
+* Ask about recording the session / screen / discussions.
+* Ask participants about their background with programming, circuits, and machine learning.
+* Explain what the project is, what machine learning is, at a high level.
 * Install our software (if participants are using their own computers)
 * Get everything running
-* Load Arduino code
-* Build circuit
-* Run our example
+* Load Arduino code (we'll do for them)
+* Build circuit (we'll do for them)
+* Run our example, with the game as output
 * Show them how to modify training data
-* Change something specific about our example
+* Change something specific about our example (i.e. new training samples)
 * Show people how to edit code / where to find documentation
 * Overview of other examples
 * Do something more open-ended
+* Closing discussion / debrief.
 
 Thoughts
 * Preinstall software and pre-create circuits?
