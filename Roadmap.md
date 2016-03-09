@@ -18,6 +18,7 @@
 
 * Way to specify calibration samples to be collected by example user.
 * Way to specify desirable qualities of data collected in evaluation samples.
+* Naming individual features.
 
 ## Evaluation / Testing
 
