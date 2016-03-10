@@ -27,11 +27,12 @@ Workshop Steps
 * Load Arduino code (we'll do for them)
 * Build circuit (we'll do for them)
 * Run our example, with the game as output
-* Show them how to modify training data
+* Show them how to modify training data. 
+* Explain qualities of training data (e.g. what happens when you add more examples. temporal vs. static classification. null rejection).
 * Change something specific about our example (i.e. new training samples)
-* Show people how to edit code / where to find documentation
 * Overview of other examples
 * Do something more open-ended
+* Show people how to edit code / where to find documentation
 * Closing discussion / debrief.
 
 Thoughts
