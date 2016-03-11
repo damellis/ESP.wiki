@@ -22,9 +22,10 @@
 * Way to specify calibration samples to be collected by example user.
 * Way to specify desirable qualities of data collected in evaluation samples.
 
-## Basic Evaluation / Testing
+## Evaluation / Testing
 
 * ~~End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.~~
+* Way to save and load test data.
 
 ## Training Data Collection
 
