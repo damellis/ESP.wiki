@@ -25,7 +25,7 @@
 * End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.
 * Way to specify ground truth in test data so we can compute accuracy and recall.
 * Save all live data history for use as potential training or test data.
-* Way to create new training samples from test data or from history of live data.
+* Way to create new training samples from history of live data (or from test data).
 * Validating model itself: Scoring pipeline and training data using K-folds validation.
 
 ## Documentation
