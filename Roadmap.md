@@ -48,6 +48,7 @@
 * Scoring test data across multiple pipeline configurations.
 * Way to specify ground truth in test data so we can compute accuracy and recall.
 * Validating model itself: Scoring pipeline and training data using K-folds validation.
+* Ability to compare different training data sets (e.g. in different tabs).
 
 ## Documentation
 * Documentation of the GUI: keyboard shortcuts, etc.
