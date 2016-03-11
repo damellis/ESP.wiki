@@ -42,29 +42,40 @@
 * Visual indication that training data has changed since model was last trained.
 * Visual indication that training is complete.
 
+## Documentation
+* Documentation of the GUI: keyboard shortcuts, etc.
+
+# Later (i.e. post user-study / UIST deadline)
+
 ## Naming Individual Features / Dimensions / Samples
 
 * Labeling individual dimensions of sensor data.
 * Labeling individual features.
+
+## Output Streams
+* Means of streaming predictions from our software back to an Arduino.
+* Means of calling user function with predictions.
+
+## Input Streams
+* Kinect as input data stream.
+
+## Porting
+* Continue port of GRT to Arduino boards.
+* Explore running on the Raspberry Pi (using its I/O directly).
+
+## Training Data
+* Variable numbers of classes.
+* Ability to display arbitrary samples (from the same or different classes) side-by-side.
 * Ability to name individual training samples.
 
-## Advanced Evaluation / Testing
+## Evaluation / Testing
 
 * Scoring test data across multiple pipeline configurations.
 * Way to specify ground truth in test data so we can compute accuracy and recall.
 * Validating model itself: Scoring pipeline and training data using K-folds validation.
 * Ability to compare different training data sets (e.g. in different tabs).
 
-## Documentation
-* Documentation of the GUI: keyboard shortcuts, etc.
-
-## Later (i.e. post user-study / UIST deadline)
-* Means of streaming predictions from our software back to an Arduino.
-* Continue port of GRT to Arduino boards.
-* Explore running on the Raspberry Pi (using its I/O directly).
-* Kinect as input data stream.
+## Other
 * Timestamping sensor data and temporal normalization.
-* Variable numbers of classes.
-* Ability to display arbitrary samples (from the same or different classes) side-by-side.
 * Relabeling samples.
 * Means of packaging up code and data into a single file.
