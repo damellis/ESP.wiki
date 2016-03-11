@@ -39,6 +39,11 @@
 
 * Run even if OStreams can't connect.
 * Keyboard shortcut for saving current training data.
+* Visual indication that training data has changed since model was last trained.
+* Visual indication that training is complete.
+
+## Naming Individual Features / Dimensions / Samples
+
 * Labeling individual dimensions of sensor data.
 * Labeling individual features.
 * Ability to name individual training samples.
