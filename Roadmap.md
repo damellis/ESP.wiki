@@ -10,15 +10,17 @@
 
 ## Example Application Development and Pilot User Testing
 
-* Develop a few reasonable example applications.
-* Fix any obvious bugs that crop up in the process.
-* Publish our system and examples somewhere for people to download (w/ instructions?)
+* ~~Develop a few reasonable example applications.~~
+* ~~Fix any obvious bugs that crop up in the process.~~
+
+## Example Application Development
+
+* Auto trim background / resting data in DTW example?
 
 ## Example Sharing and Calibration
 
 * Way to specify calibration samples to be collected by example user.
 * Way to specify desirable qualities of data collected in evaluation samples.
-* Naming individual features.
 
 ## Basic Evaluation / Testing
 
@@ -51,6 +53,7 @@
 * Means of streaming predictions from our software back to an Arduino.
 * Continue port of GRT to Arduino boards.
 * Explore running on the Raspberry Pi (using its I/O directly).
+* Kinect as input data stream.
 * Timestamping sensor data and temporal normalization.
 * Variable numbers of classes.
 * Ability to display arbitrary samples (from the same or different classes) side-by-side.
