@@ -8,14 +8,12 @@
 * ~~Relabel training samples.~~
 * ~~Highlight predictions in the live input data stream.~~
 
-## Example Application Development and Pilot User Testing
+## Example Application Development
 
 * ~~Develop a few reasonable example applications.~~
 * ~~Fix any obvious bugs that crop up in the process.~~
-
-## Example Application Development
-
 * Auto trim background / resting data in DTW example?
+* Develop a good / reliable audio classification example.
 
 ## Example Sharing and Calibration
 
@@ -27,7 +25,7 @@
 * ~~End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.~~
 * Way to save and load test data.
 
-## Training Data Collection
+## Training Data
 
 * Way to create new training samples from history of live data (or from test data).
 
