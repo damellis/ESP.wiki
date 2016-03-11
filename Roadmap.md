@@ -25,7 +25,9 @@
 ## Basic Evaluation / Testing
 
 * ~~End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.~~
-* Save all live data history for use as potential training or test data.
+
+## Training Data Collection
+
 * Way to create new training samples from history of live data (or from test data).
 
 ## Pipeline Tuning
@@ -39,6 +41,7 @@
 * Keyboard shortcut for saving current training data.
 * Labeling individual dimensions of sensor data.
 * Labeling individual features.
+* Ability to name individual training samples.
 
 ## Advanced Evaluation / Testing
 
