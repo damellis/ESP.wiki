@@ -28,6 +28,10 @@ Stephen Oney and Joel Brandt. 2012. Codelets: linking interactive documentation 
 
 Björn Hartmann, Loren Yu, Abel Allison, Yeonsoo Yang, and Scott R. Klemmer. 2008. Design as exploration: creating interface alternatives through parallel authoring and runtime tuning. In Proceedings of the 21st annual ACM symposium on User interface software and technology (UIST '08). ACM, New York, NY, USA, 91-100. DOI=http://dx.doi.org/10.1145/1449715.1449732
 
+# Papers: Electronics Hobbyists and Sensors
+
+Martin, Fred G. "Ideal and real systems: A study of notions of control in undergraduates who design robots." In Y. Kafai and M. Resnick (Eds.), Constructionism in Practice: Rethinking the Roles of Technology in Learning. 1996.
+
 # Software
 
 [Microsoft Azure Learning Studio](https://studio.azureml.net)
