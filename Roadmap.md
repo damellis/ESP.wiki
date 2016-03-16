@@ -17,7 +17,7 @@
 
 ## Example Sharing and Calibration
 
-* Way to specify calibration samples to be collected by example user.
+* Way to specify calibration samples to be collected by example user and use those samples to calibrate incoming sensor data.
 * Way to specify desirable qualities of data collected in evaluation samples.
 
 ## Evaluation / Testing
