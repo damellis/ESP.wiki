@@ -17,7 +17,7 @@
 
 ## Example Sharing and Calibration
 
-* Way to specify calibration samples to be collected by example user and use those samples to calibrate incoming sensor data.
+* Way to specify calibration samples to be collected by example user and use those samples to calibrate incoming sensor data. Calibration may need to transform training (and test) data as well as live data.
 * Way to specify desirable qualities of data collected in evaluation samples.
 * Question: do we include this in the user study? Or evaluate it from a purely functional perspective?
 
