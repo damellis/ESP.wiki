@@ -21,6 +21,11 @@
 * Way to specify desirable qualities of data collected in evaluation samples.
 * Question: do we include this in the user study? Or evaluate it from a purely functional perspective?
 
+## Pipeline Tuning
+
+* Way to tune post-processing parameters in GUI and visualize results.
+* Way to tune pre-processing or classifier parameters in GUI, especially null rejection thresholds.
+
 ## Evaluation / Testing
 
 * ~~End-to-end testing: Way for user to collect test data to compare with training data provided by example author (in cases where training data is shared). For instance, may want a long time series w/ multiple different classes. Then the GUI can show the classes identified by the pipeline for verification by the user.~~
@@ -30,11 +35,6 @@
 
 * Way to create new training samples from history of live data (or from test data).
 * Way to create test data from history of live data.
-
-## Pipeline Tuning
-
-* Way to tune post-processing parameters in GUI and visualize results.
-* Way to tune pre-processing or classifier parameters in GUI, especially null rejection thresholds.
 
 ## Usability Improvements
 
