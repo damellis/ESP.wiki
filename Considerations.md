@@ -55,6 +55,8 @@ Which knobs can the system tune automatically to improve accuracy? Which do the 
 
 How do we help people know what classifiers they might use? Documentation that explains the trade-offs?
 
+Related work / references: See Juxtapose paper (Auto generate sliders for every global variable). Also see Michael Terry dissertation "Set-based user interaction", appendix B (partial: delay assignment of the value of a variable until runtime). 
+
 * speed vs. accuracy (post-processing modules)
 * false positive vs. false negative (null rejection)
 
