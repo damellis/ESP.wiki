@@ -37,11 +37,11 @@
 
 ## Usability Improvements
 
-* Run even if OStreams can't connect.
-* Keyboard shortcut for saving current training data.
+* ~~Run even if OStreams can't connect.~~
+* ~~Keyboard shortcut for saving current training data.~~
 * Visual indication that training data has changed since model was last trained.
 * Visual indication that training is complete.
-* Draw outlines on tabs.
+* ~~Draw outlines on tabs.~~
 
 ## Documentation
 * Documentation of the GUI: keyboard shortcuts, etc.
