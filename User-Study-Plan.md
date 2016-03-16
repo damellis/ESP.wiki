@@ -30,6 +30,7 @@ Workshop Steps
 * Show them how to modify training data. 
 * Explain qualities of training data (e.g. what happens when you add more examples. temporal vs. static classification. null rejection).
 * Change something specific about our example (i.e. new training samples)
+* Calibration: e.g. use a training set from a different accelerometer
 * Overview of other examples
 * Do something more open-ended
 * Show people how to edit code / where to find documentation
