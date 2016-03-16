@@ -28,6 +28,7 @@
 ## Training Data
 
 * Way to create new training samples from history of live data (or from test data).
+* Way to create test data from history of live data.
 
 ## Pipeline Tuning
 
