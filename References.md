@@ -39,3 +39,5 @@ Martin, Fred G. "Ideal and real systems: A study of notions of control in underg
 [ml.lib: GRT for Max and Pure Data](https://github.com/cmuartfab/ml-lib)
 
 [Wekinator](http://www.wekinator.org)
+
+What are other good real-time machine learning libraries / frameworks (e.g. Python, Javascript, Java)?
