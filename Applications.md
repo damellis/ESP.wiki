@@ -27,6 +27,11 @@ Gesture Recognition (using DTW), Wii-like
 
 ## Microphone
 
+Pipeline / feature considerations:
+* SVM on raw FFT data can work well for single-pitch (or dominant frequency) sounds (e.g. bell, ringing a glass).
+* FFTFeature provided by GRT is super noisy. It picks the highest magnitude frequencies, but with noise, the highest magnitude frequencies change randomly / frequently. Can we filter out background? Need a way to get dominant frequencies and their magnitudes together (parallel feature extraction and composition). 
+* Zero-crossing can also work well. PCA too.
+
 Audio localization (directionality) using two (or more?) microphones.
 
 Geometric sensing using audio:
