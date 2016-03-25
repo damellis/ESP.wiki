@@ -26,7 +26,13 @@ Designing for Effective End-User Interaction with Machine Learning, Salem Amersh
 
 Stephen Oney and Joel Brandt. 2012. Codelets: linking interactive documentation and example code in the editor. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '12). ACM, New York, NY, USA, 2697-2706. DOI=http://dx.doi.org/10.1145/2207676.2208664
 
+Joel Brandt, Mira Dontcheva, Marcos Weskamp, and Scott R. Klemmer. 2010. Example-centric programming: integrating web search into the development environment. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10). ACM, New York, NY, USA, 513-522. DOI=http://dx.doi.org/10.1145/1753326.1753402
+
 Björn Hartmann, Loren Yu, Abel Allison, Yeonsoo Yang, and Scott R. Klemmer. 2008. Design as exploration: creating interface alternatives through parallel authoring and runtime tuning. In Proceedings of the 21st annual ACM symposium on User interface software and technology (UIST '08). ACM, New York, NY, USA, 91-100. DOI=http://dx.doi.org/10.1145/1449715.1449732
+
+Brian Lee, Savil Srivastava, Ranjitha Kumar, Ronen Brafman, and Scott R. Klemmer. 2010. Designing with interactive example galleries. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10). ACM, New York, NY, USA, 2257-2266. DOI=http://dx.doi.org/10.1145/1753326.1753667
+
+Ranjitha Kumar, Jerry O. Talton, Salman Ahmad, and Scott R. Klemmer. 2011. Bricolage: example-based retargeting for web design. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '11). ACM, New York, NY, USA, 2197-2206. DOI=http://dx.doi.org/10.1145/1978942.1979262 (This is something of a contrasting approach, turning existing finished products into templates rather than requiring explicit template / example authoring.)
 
 # Papers: Electronics Hobbyists and Sensors
 
