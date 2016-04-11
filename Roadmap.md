@@ -81,3 +81,7 @@
 * Timestamping sensor data and temporal normalization.
 * Relabeling samples.
 * Means of packaging up code and data into a single file.
+
+# Future
+
+Support multiple independent models.
