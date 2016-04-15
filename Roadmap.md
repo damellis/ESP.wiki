@@ -17,14 +17,13 @@
 
 ## Example Sharing and Calibration
 
-* Way to specify calibration samples to be collected by example user and use those samples to calibrate incoming sensor data. Calibration may need to transform training (and test) data as well as live data.
-* Way to specify desirable qualities of data collected in evaluation samples.
-* Question: do we include this in the user study? Or evaluate it from a purely functional perspective?
+* ~~Way to specify calibration samples to be collected by example user and use those samples to calibrate incoming sensor data. Calibration may need to transform training (and test) data as well as live data.~~
+* Way to specify desirable qualities of data collected in evaluation samples / provide warnings or errors if samples aren't good.
 
 ## Pipeline Tuning
 
-* Way to tune post-processing parameters in GUI and visualize results.
-* Way to tune pre-processing or classifier parameters in GUI, especially null rejection thresholds.
+* ~Way to tune post-processing parameters in GUI and visualize results.~~
+* ~~Way to tune pre-processing or classifier parameters in GUI, especially null rejection thresholds.~~
 
 ## Evaluation / Testing
 
@@ -40,7 +39,7 @@
 
 * ~~Run even if OStreams can't connect.~~
 * ~~Keyboard shortcut for saving current training data.~~
-* Visual indication that training data has changed since model was last trained.
+* ~~Visual indication that training data has changed since model was last trained.~~
 * Visual indication that training is complete.
 * ~~Draw outlines on tabs.~~
 
