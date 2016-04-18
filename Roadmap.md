@@ -71,7 +71,7 @@
 
 ## Evaluation / Testing
 
-* Scoring test data across multiple pipeline configurations.
+* [Scoring test data across multiple pipeline configurations.](https://github.com/damellis/sensors/issues/151)
 * [Way to specify ground truth in test data so we can compute accuracy and recall.](https://github.com/damellis/sensors/issues/144)
 * [Validating model itself: Scoring pipeline and training data using K-folds validation.](https://github.com/damellis/sensors/issues/116)
 * [Ability to compare different training data sets (e.g. in different tabs).](https://github.com/damellis/sensors/issues/147)
