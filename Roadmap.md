@@ -1,3 +1,5 @@
+# This page is obsolete. See: https://github.com/damellis/sensors/milestones
+
 ## ~~Basic Functionality for Full Training and Prediction Workflow~~
 
 * ~~Show prediction probabilities for each class.~~
