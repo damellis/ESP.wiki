@@ -13,7 +13,7 @@
 * ~~Develop a few reasonable example applications.~~
 * ~~Fix any obvious bugs that crop up in the process.~~
 * Auto trim background / resting data in DTW example?
-* Develop a good / reliable audio classification example.
+* [Develop a good / reliable audio classification example.](https://github.com/damellis/sensors/issues/96)
 
 ## Example Sharing and Calibration
 
