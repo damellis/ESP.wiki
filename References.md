@@ -22,6 +22,8 @@ Shahriar Nirjon, Robert F. Dickerson, Philip Asare, Qiang Li, Dezhi Hong, John A
 
 Designing for Effective End-User Interaction with Machine Learning, Salem Amershi, dissertation, University of Washington 2012: http://research.microsoft.com/en-us/um/people/samershi/papers/amershi_Dissertation_2012.pdf
 
+[Human-Centred Machine Learning Workshop](http://hcml2016.goldsmithsdigital.com/program/) at CHI 2016.
+
 # Papers: Examples
 
 Stephen Oney and Joel Brandt. 2012. Codelets: linking interactive documentation and example code in the editor. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '12). ACM, New York, NY, USA, 2697-2706. DOI=http://dx.doi.org/10.1145/2207676.2208664
