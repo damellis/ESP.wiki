@@ -3,7 +3,7 @@
 * Detecting static postures using an accelerometer.
 * Detecting objects using a color sensor.
 * Detecting frequency-based sounds using a microphone.
-* To add: detecting temporal gestures using an accelerometer.
+* Detecting temporal gestures using an accelerometer.
 
 # Other Possibilities
 
