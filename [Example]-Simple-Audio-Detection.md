@@ -4,7 +4,7 @@ The source code of this example can be found in the repository [[link](https://g
 
 ## Video
 
-Here is a short video of demonstrating dial-tone detection.
+Here is a short [video](https://youtu.be/2df49fEzFUw) of demonstrating piano key press detection.
 
 ## What you will need?
 
