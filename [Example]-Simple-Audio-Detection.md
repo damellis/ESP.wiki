@@ -2,9 +2,13 @@ In this example, we will show you how to use [ESP](https://github.com/damellis/E
 
 The source code of this example can be found in the repository [[link](https://github.com/damellis/ESP/blob/master/Xcode/ESP/src/user_audio_beat.h)].
 
-## Video
+## Video & Screenshots
 
 Here is a short [video](https://youtu.be/2df49fEzFUw) of demonstrating piano key press detection.
+
+![Calibration](https://cloud.githubusercontent.com/assets/941519/15068071/a0e18aec-1329-11e6-9970-47da0e648da4.png)
+![Pipeline and FFT](https://cloud.githubusercontent.com/assets/941519/15068072/a0f32928-1329-11e6-9577-f0a86b6836d8.png)
+![Training data with FFT features](https://cloud.githubusercontent.com/assets/941519/15068073/a0fc2a32-1329-11e6-8262-43fc18e0cd3f.png)
 
 ## What you will need?
 
