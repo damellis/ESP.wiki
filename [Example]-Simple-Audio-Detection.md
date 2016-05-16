@@ -20,7 +20,16 @@ The example can also be configured to use an [electret microphone](https://en.wi
 
 ### FFT
 
+Fast Fourier Transform (FFT) is a signal processing technique to convert a
+signal from its original domain (such as time) to a representation in the
+frequency domain.
+
 ### SVM
+
+Support Vector Machines (SVM) a discriminative classifier formally defined by a
+separating hyperplane. The discriminative nature makes it a nice fit for audio
+classification. For more about SVM, please see the
+[OpenCV SVM tutorial](http://docs.opencv.org/2.4/doc/tutorials/ml/introduction_to_svm/introduction_to_svm.html).
 
 ## Example code walkthrough
 
@@ -45,5 +54,12 @@ void setup() {
     usePipeline(pipeline);
 }
 ```
+
 ## Future work and ideas
 
+One possible idea is to use this pipeline to detect customized tangible input
+devices such as Lamello [1].
+
+[1] Savage, Valkyrie, et al. "Lamello: Passive acoustic sensing for tangible
+input components." Proceedings of the 33rd Annual ACM Conference on Human
+Factors in Computing Systems. ACM, 2015.
