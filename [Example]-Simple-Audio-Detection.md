@@ -68,6 +68,7 @@ void setup() {
 The code above first names the input data as "audio".
 
 Then a calibrator is specified with two calibration process:
+
 1. Keep silent to collect data that represents the background noise.
 2. Shout or make noises so that the range of this microphone can be measured.
 
@@ -87,7 +88,8 @@ computed with a hop size of
 this means in 1 second, we will have 5000 / 128 = 39 classifcation results. We
 picked 40 as a nice number. 25 should be a
 [tuneable parameter](http://damellis.github.io/ESP/class_tuneable.html) so that
-different false positive rate can be controlled.
+different false positive rate can be controlled. In this example, we just set it
+directly.
 
 ## Data Collection
 
