@@ -1,6 +1,8 @@
 In this example, we will show you how to use
 [ESP](https://github.com/damellis/ESP) to create a simple audio classifier that
-can recognize sounds with distinct frequency spectrum characteristics.
+can recognize sounds with distinct frequency spectrum characteristics. If you
+haven't read [the tutorial of performing gesture recognition](#todo) using
+accelerometers, you should at least skim it to know the general workflow.
 
 The source code of this example can be found in the repository
 [[link](https://github.com/damellis/ESP/blob/master/Xcode/ESP/src/user_audio_beat.h)].
