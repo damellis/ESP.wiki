@@ -8,6 +8,8 @@ Björn Hartmann, Leith Abdulla, Manas Mittal, and Scott R. Klemmer. 2007. Author
 
 Daniel Ashbrook and Thad Starner. 2010. MAGIC: a motion gesture design tool. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10). ACM, New York, NY, USA, 2159-2168. DOI=http://dx.doi.org/10.1145/1753326.1753653
 
+Rebecca Fiebrink, Perry R. Cook, and Dan Trueman. 2011. Human model evaluation in interactive supervised learning. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '11). ACM, New York, NY, USA, 147-156. DOI=http://dx.doi.org/10.1145/1978942.1978965
+
 Jun Kato, Sean McDirmid, and Xiang Cao. 2012. DejaVu: integrated support for developing interactive camera-based programs. In Proceedings of the 25th annual ACM symposium on User interface software and technology (UIST '12). ACM, New York, NY, USA, 189-196. DOI=http://dx.doi.org/10.1145/2380116.2380142
 
 Kayur Patel, Naomi Bancroft, Steven M. Drucker, James Fogarty, Andrew J. Ko, and James Landay. 2010. Gestalt: integrated support for implementation and analysis in machine learning. In Proceedings of the 23nd annual ACM symposium on User interface software and technology (UIST '10). ACM, New York, NY, USA, 37-46. DOI=http://dx.doi.org/10.1145/1866029.1866038
