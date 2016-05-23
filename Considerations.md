@@ -13,6 +13,8 @@ For example, how do you calibrate a microphone? Can't necessarily ensure silence
 
 Might need to use both actual calibration data collected by the user and "magic numbers" from datasheets or elsewhere.
 
+In general, each sample of data (whether live data or training data) needs to be associated with its corresponding sensor calibration metadata (e.g. range and sample rate of the sensor). Calibration functions likely need to use the calibration metadata associated with all relevant data (including live data and all training data). For instance, if some training data was recorded with a 2G accelerometer, some with a 4G, and some with an 8G, the calibration function may want to clip all samples (live and recorded) to +/- 2G. Similarly, if working with audio data collected at different sample rates, the calibration function may want to sub-sample all data to the lowest sample rate.
+
 Giving person that creates the tool a markup language to provide instructions (script) to user for collecting calibration data. Ability to collect and save the resulting data into specific places.
 
 Sharing physical test samples, not just test data. Physical calibration? What references can we use? Include instructions for use. 
