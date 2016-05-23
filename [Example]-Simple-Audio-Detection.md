@@ -1,7 +1,7 @@
 In this example, we will show you how to use
 [ESP](https://github.com/damellis/ESP) to create a simple audio classifier that
 can recognize sounds with distinct frequency spectrum characteristics. If you
-haven't read [the tutorial of performing gesture recognition](#todo) using
+haven't read [the tutorial of performing gesture recognition](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1) using
 accelerometers, you should at least skim it to know the general workflow.
 
 The source code of this example can be found in the repository
