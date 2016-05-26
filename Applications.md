@@ -48,10 +48,10 @@ Frequency Detection
 * http://www.instructables.com/id/Arduino-Pitch-Detection-Algorithm-AMDF/
 
 Beat detection / spectrum analysis in music.
-* http://stackoverflow.com/questions/79445/beats-per-minute-from-real-time-audio-input/81462#81462
-* http://archive.gamedev.net/archive/reference/programming/features/beatdetection/
-* http://dpeckett.com/beat-detection-on-the-arduino
-* http://monket.net/dancing-monkeys/DancingMonkeys.pdf
+* Discussion: http://stackoverflow.com/questions/79445/beats-per-minute-from-real-time-audio-input/81462#81462
+* FFT-based Algorithm: http://archive.gamedev.net/archive/reference/programming/features/beatdetection/
+* Test Data Set: http://www.music-ir.org/mirex/wiki/2006:Audio_Beat_Tracking
+* Arduino-based approach: http://dpeckett.com/beat-detection-on-the-arduino
 
 Speech-Onset detection
 * http://www.mirlab.org/conference_papers/International_Conference/Eurospeech%201997/pdf/tab/a0199.pdf)
