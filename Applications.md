@@ -24,6 +24,7 @@ Activity Recognition
 Gesture Recognition (using DTW), Wii-like
 * Exemplar
 * MAGIC
+* [wiigee](http://www.wiigee.org/)
 
 ## Microphone
 
