@@ -1,3 +1,5 @@
+This page covers related systems / interfaces for supporting machine learning or example-centric development. For papers on specific applications of machine learning, see the [[Applications]] page.
+
 # Papers: Machine Learning
 
 Anind K. Dey, Raffay Hamid, Chris Beckmann, Ian Li, and Daniel Hsu. 2004. a CAPpella: programming by demonstration of context-aware applications. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '04). ACM, New York, NY, USA, 33-40. DOI=http://dx.doi.org/10.1145/985692.985697
