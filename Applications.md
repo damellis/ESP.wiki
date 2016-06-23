@@ -31,6 +31,10 @@ Detecting the occurrence of physical activities:
 
 The BMI160 IMU has built-in step detection, no-motion detection, tap detection, and free-fall detection. See [datasheet](https://ae-bst.resource.bosch.com/media/products/dokumente/bmi160/BST-BMI160-DS000-07.pdf)
 
+Walk Detection
+
+Agata Brajdic and Robert Harle. 2013. Walk detection and step counting on unconstrained smartphones. In Proceedings of the 2013 ACM international joint conference on Pervasive and ubiquitous computing (UbiComp '13). ACM, New York, NY, USA, 225-234. DOI=http://dx.doi.org/10.1145/2493432.2493449
+
 Free Fall Detection
 * http://cache.freescale.com/files/sensors/doc/app_note/AN3151.pdf
 
