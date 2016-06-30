@@ -58,6 +58,8 @@ Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for s
 * scoring training data using a classifier trained on the training data itself
 Then, have the user re-label data which is given a different label by the classifier than was initially assigned by the user, or those which are given the same label but a low confidence by the classifier.
 
+Our problem is different from traditional active labeling / active learning because our user is supplying additional / new training data, not simply re-labeling existing data. That makes the problem different (harder?) because it's not a matter of simply correcting labels but collecting data that covers the feature space in a good way.
+
 # Configuring Pipeline
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
