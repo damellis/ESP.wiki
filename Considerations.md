@@ -51,6 +51,13 @@ Don't need to recollect training data when you modify the pipeline.
 
 Matching new training data to existing training data? Can we auto-suggest a class that your new sample might belong to?
 
+## Scoring of Training Samples
+
+Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003 suggest two approaches:
+* scoring training data using a classifier trained on previously-labeled (and verified) data
+* scoring training data using a classifier trained on the training data itself
+Then, have the user re-label data which is given a different label by the classifier than was initially assigned by the user, or those which are given the same label but a low confidence by the classifier.
+
 # Configuring Pipeline
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
