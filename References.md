@@ -26,6 +26,12 @@ Shahriar Nirjon, Robert F. Dickerson, Philip Asare, Qiang Li, Dezhi Hong, John A
 
 Designing for Effective End-User Interaction with Machine Learning, Salem Amershi, dissertation, University of Washington 2012: http://research.microsoft.com/en-us/um/people/samershi/papers/amershi_Dissertation_2012.pdf
 
+Todd Kulesza, Margaret Burnett, Weng-Keen Wong, and Simone Stumpf. 2015. Principles of Explanatory Debugging to Personalize Interactive Machine Learning. In Proceedings of the 20th International Conference on Intelligent User Interfaces (IUI '15). ACM, New York, NY, USA, 126-137. DOI=http://dx.doi.org/10.1145/2678025.2701399
+
+Simone Stumpf, Vidya Rajaram, Lida Li, Weng-Keen Wong, Margaret Burnett, Thomas Dietterich, Erin Sullivan, and Jonathan Herlocker. 2009. Interacting meaningfully with machine learning systems: Three experiments. Int. J. Hum.-Comput. Stud. 67, 8 (August 2009), 639-662. DOI=http://dx.doi.org/10.1016/j.ijhcs.2009.03.004
+
+Jerry Fails and Dan Olsen. 2003. A design tool for camera-based interaction. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '03). ACM, New York, NY, USA, 449-456. DOI=http://dx.doi.org/10.1145/642611.642690
+
 [Human-Centred Machine Learning Workshop](http://hcml2016.goldsmithsdigital.com/program/) at CHI 2016.
 
 # Papers: Examples
