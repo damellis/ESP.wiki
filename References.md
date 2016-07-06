@@ -32,7 +32,7 @@ Simone Stumpf, Vidya Rajaram, Lida Li, Weng-Keen Wong, Margaret Burnett, Thomas 
 
 Jerry Fails and Dan Olsen. 2003. A design tool for camera-based interaction. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '03). ACM, New York, NY, USA, 449-456. DOI=http://dx.doi.org/10.1145/642611.642690
 
-[Human-Centred Machine Learning Workshop](http://hcml2016.goldsmithsdigital.com/program/) at CHI 2016.
+[Human-Centred Machine Learning Workshop](http://hcml2016.goldsmithsdigital.com/program/) at CHI 2016: [summary of themes](https://docs.google.com/document/d/11mWvk_8l0C0PLPd0XLeomrcIB5VfXZA-JpCmhajejKE/edit?pref=2&pli=1).
 
 # Papers: Examples
 
