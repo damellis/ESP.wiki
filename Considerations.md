@@ -51,42 +51,6 @@ Don't need to recollect training data when you modify the pipeline.
 
 Matching new training data to existing training data? Can we auto-suggest a class that your new sample might belong to?
 
-## Refinement of Training Data
-
-### Classes or individual samples are hard to distinguish / miscategorized
-
-Need to show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. 
-
-### False negative: an action was missed by the system
-
-Potential responses:
-* increase null rejection thresholds (variability)
-* add missed sample to the training data
-* add other training data samples
-
-### False positive: an action was detected that shouldn't have been
-
-Potential responses:
-* lowering null rejection thresholds
-* deleting or trimming training samples that generated / contributed to the false positive
-
-Useful information:
-* distance from the live data to the predicted class
-* some measure of the extent to which / in what way each sample in that class contributed
-
-### Need for additional data (or not)
-
-Would be good to have some understanding of the extent to which new training samples are doing anything. 
-
-### Other Approaches
-
-Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003 suggest two approaches:
-* scoring training data using a classifier trained on previously-labeled (and verified) data
-* scoring training data using a classifier trained on the training data itself
-Then, have the user re-label data which is given a different label by the classifier than was initially assigned by the user, or those which are given the same label but a low confidence by the classifier.
-
-Our problem is different from traditional active labeling / active learning because our user is supplying additional / new training data, not simply re-labeling existing data. That makes the problem different (harder?) because it's not a matter of simply correcting labels but collecting data that covers the feature space in a good way.
-
 # Configuring Pipeline
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
@@ -129,6 +93,46 @@ What is the analysis process when training is slow? You might want to save multi
 Might need to allow the user to specify parts of the test data to ignore (e.g. transition between two states where I don't really care what the system predicts). More generally, how does the user specify expected classifications? This is likely to be different for static vs. temporal classifiers.
 
 How do we visualize features with different scales / units? Do we need a way to specify which units go with which features?
+
+## Refinement of Training Data
+
+### Classes or individual samples are hard to distinguish / miscategorized
+
+Need to show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. 
+
+### False negative: an action was missed by the system
+
+Potential responses:
+* increase null rejection thresholds (variability)
+* add missed sample to the training data
+* add other training data samples
+
+### False positive: an action was detected that shouldn't have been
+
+Potential responses:
+* lowering null rejection thresholds
+* deleting or trimming training samples that generated / contributed to the false positive
+
+Useful information:
+* distance from the live data to the predicted class
+* some measure of the extent to which / in what way each sample in that class contributed
+
+### Need for additional data (or not)
+
+Would be good to have some understanding of the extent to which new training samples are doing anything. 
+
+### Scoring test data
+
+Evaluation method may change based on the kind of classifier. e.g. may need to use a time-based algorithm (that allows for small variations in start and end points of classification) along the lines of [André Gensler, Bernhard Sick, "Novel Criteria to Measure Performance of Time Series Segmentation Techniques"](http://ceur-ws.org/Vol-1226/paper31.pdf)
+
+### Other Approaches
+
+Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003 suggest two approaches:
+* scoring training data using a classifier trained on previously-labeled (and verified) data
+* scoring training data using a classifier trained on the training data itself
+Then, have the user re-label data which is given a different label by the classifier than was initially assigned by the user, or those which are given the same label but a low confidence by the classifier.
+
+Our problem is different from traditional active labeling / active learning because our user is supplying additional / new training data, not simply re-labeling existing data. That makes the problem different (harder?) because it's not a matter of simply correcting labels but collecting data that covers the feature space in a good way.
 
 # Integration Into Project
 
