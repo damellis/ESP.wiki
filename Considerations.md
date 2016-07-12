@@ -74,6 +74,10 @@ Useful information:
 * distance from the live data to the predicted class
 * some measure of the extent to which / in what way each sample in that class contributed
 
+### Need for additional data (or not)
+
+Would be good to have some understanding of the extent to which new training samples are doing anything. 
+
 ### Other Approaches
 
 Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003 suggest two approaches:
