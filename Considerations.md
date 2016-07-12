@@ -51,7 +51,24 @@ Don't need to recollect training data when you modify the pipeline.
 
 Matching new training data to existing training data? Can we auto-suggest a class that your new sample might belong to?
 
-## Scoring of Training Samples
+## Refinement of Training Data
+
+### Classes or individual samples are hard to distinguish / miscategorized
+
+To show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. 
+
+### False negative: an action was missed by the system
+
+Potential responses:
+* increase null rejection thresholds (variability)
+* add missed sample to the training data
+* add other training data samples
+
+### False positive: an action was detected that shouldn't have been
+
+
+
+### Other Approaches
 
 Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003 suggest two approaches:
 * scoring training data using a classifier trained on previously-labeled (and verified) data
