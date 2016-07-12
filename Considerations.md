@@ -96,6 +96,8 @@ How do we visualize features with different scales / units? Do we need a way to 
 
 ## Refinement of Training Data
 
+See [Discovering Informative Patterns and Data Cleaning](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a useful summary.
+
 ### Classes or individual samples are hard to distinguish / miscategorized
 
 Need to show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ross et all discuss one approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time.
