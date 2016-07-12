@@ -55,7 +55,7 @@ Matching new training data to existing training data? Can we auto-suggest a clas
 
 ### Classes or individual samples are hard to distinguish / miscategorized
 
-To show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. 
+Need to show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. 
 
 ### False negative: an action was missed by the system
 
@@ -66,7 +66,13 @@ Potential responses:
 
 ### False positive: an action was detected that shouldn't have been
 
+Potential responses:
+* lowering null rejection thresholds
+* deleting or trimming training samples that generated / contributed to the false positive
 
+Useful information:
+* distance from the live data to the predicted class
+* some measure of the extent to which / in what way each sample in that class contributed
 
 ### Other Approaches
 
