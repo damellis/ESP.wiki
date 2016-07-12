@@ -31,6 +31,8 @@ Example: color sensor. Seems complicated to translate between different color se
 
 Example: audio. To what extent will you be able to re-use someone else's training data? Might need to tune the pipeline to get classification to work with different setups. Can we normalize temporally (down-sampling or up-sampling) rather than modifying the pipeline (e.g. FFT parameters)?
 
+See Jeffrey et al, ["A Pipelined Framework for Online Cleaning of Sensor Data Streams"](http://cs.sch.ac.kr/lecture/CompApp/RFID/A_Pipelined_Framework_for_Online_Cleaning_of_Sensor_Data_Streams.pdf) for a system (also called ESP!) that provides methods for online cleaning of data, e.g. based on individual data points, aggregation / smoothing over time windows or redundant sensors, etc.
+
 # Managing Training Data
 
 This includes acquiring, labeling, and editing training samples. It could also include drawing on existing corpuses of data, or allowing users to share data with each other.
