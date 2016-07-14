@@ -96,7 +96,7 @@ Might need to allow the user to specify parts of the test data to ignore (e.g. t
 
 How do we visualize features with different scales / units? Do we need a way to specify which units go with which features?
 
-## Things the User Might Want to Know
+## Things the User Might Want to Know / Fix
 
 ### Is any particular training sample any good?
 
@@ -109,24 +109,6 @@ We might look at the information gain of each recently-collected sample. In some
 ### Are these two classes feasible to distinguish?
 
 ### How can I improve the differentiation between these two classes?
-
-## Scores We Can Calculate
-
-### 
-
-### Impact of new data.
-
-Would be good to have some understanding of the extent to which new training samples are doing anything. Samples that do little might mean we can stop collecting data, while samples that do a lot may be a sign that they're not very good.
-
-For some classifiers (e.g. SVM), this is intimately connected with the extent to which new training samples change the boundaries between classes (although see [outlier detection](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). For other classifiers (e.g. Naive Bayes or DTW), we may also be interested in the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence).
-
-### Classes or individual samples are hard to distinguish / miscategorized
-
-Need to show which classes are easily confused, and which samples within those classes cause problems. One way to think about this is the extent to which each samples intrudes on / is similar to samples of another class. This can be because it is a useful distinguishing example, or because it's low quality or simply mislabeled. There's not necessarily any way for the system to tell the difference between useful distinguishing examples and garbage data, so we want the user to be aware of these high information gain samples. See [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a more thorough discussion. 
-
-This scoring of information gain may be different for each classifier. For instance, in an SVM, it could be the weights assigned to each sample. (Again, see Guyon, Matic, Vapnik.) For DTW, it might a comparison of the average distance of each sample to other samples in its class vs. its distance to the samples in other classes.
-
-One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ding et al, [Querying and Mining of Time Series Data: Experimental Comparison of Representations and Distance Measures](http://www.cs.ucr.edu/~eamonn/vldb_08_Experimental_comparison_time_series.pdf) survey various techniques for distance measurements for time series data. [Li et al, Linking Temporal Records](http://www.ifi.uzh.ch/dbtg/Staff/peili/paper506-li-final.pdf) discuss methods of comparing time-series data that takes into account the typical continuity of the data. Ross et all discuss an approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time. 
 
 ### False negative: an action was missed by the system
 
@@ -144,6 +126,30 @@ Potential responses:
 Useful information:
 * distance from the live data to the predicted class
 * some measure of the extent to which / in what way each sample in that class contributed
+
+## Scores We Can Calculate
+
+### Information Gain of a Sample / Confusion with Other Classes
+
+One way to think about this is the extent to which each samples intrudes on / is similar to samples of another class. A general way to calculate this is by doing leave-one-out training of the model and then calculating the class likelihoods for the left-out sample. 
+
+We may want to specialize this scoring for different classifiers. For instance, in an SVM, we may be able to calculate information gain by using the weights assigned to each sample. [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) ~~For DTW, it might a comparison of the average distance of each sample to other samples in its class vs. its distance to the samples in other classes.~~
+
+High information gain / confusion with other classes can be because a sample is a useful distinguishing example, or because it's low quality or simply mislabeled. There's not necessarily any way for the system to tell the difference between useful distinguishing examples and garbage data, so we want the user to be aware of these high information gain samples. See [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a more thorough discussion. 
+
+### Changes to Classifier Distribution
+
+A simple approach might be doing leave-one-out training, then taking the distance from the left-out sample to its own class. This only works for classifiers that implement class distances.
+
+For some classifiers (e.g. Naive Bayes or DTW), we may be able to calculate the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence). For DTW, this might be something like the average distance of a sample to every other sample relative to the average distance of all (other) samples to each other. Or, for the GRT approach more specifically, we might look at the change to the "exemplar" sample with and without the inclusion of a given sample in the training set. 
+
+For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
+
+### Classes or individual samples are hard to distinguish / miscategorized
+
+Need to show which classes are easily confused, and which samples within those classes cause problems. 
+
+One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ding et al, [Querying and Mining of Time Series Data: Experimental Comparison of Representations and Distance Measures](http://www.cs.ucr.edu/~eamonn/vldb_08_Experimental_comparison_time_series.pdf) survey various techniques for distance measurements for time series data. [Li et al, Linking Temporal Records](http://www.ifi.uzh.ch/dbtg/Staff/peili/paper506-li-final.pdf) discuss methods of comparing time-series data that takes into account the typical continuity of the data. Ross et all discuss an approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time. 
 
 ### Scoring test data
 
