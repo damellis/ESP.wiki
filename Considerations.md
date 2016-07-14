@@ -98,10 +98,11 @@ How do we visualize features with different scales / units? Do we need a way to 
 
 ## Refinement of Training Data
 
+### Impact of new data.
 
-### Need for additional data (or not)
+Would be good to have some understanding of the extent to which new training samples are doing anything. Samples that do little might mean we can stop collecting data, while samples that do a lot may be a sign that they're not very good.
 
-Would be good to have some understanding of the extent to which new training samples are doing anything. For some classifiers (e.g. SVM), this is intimately connected with the extent to which new training samples change the boundaries between classes. For other classifiers (e.g. Naive Bayes or DTW), we may also be interested in the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence).
+For some classifiers (e.g. SVM), this is intimately connected with the extent to which new training samples change the boundaries between classes. For other classifiers (e.g. Naive Bayes or DTW), we may also be interested in the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence).
 
 ### Classes or individual samples are hard to distinguish / miscategorized
 
