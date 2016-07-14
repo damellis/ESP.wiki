@@ -98,11 +98,14 @@ How do we visualize features with different scales / units? Do we need a way to 
 
 ## Refinement of Training Data
 
-See [Discovering Informative Patterns and Data Cleaning](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a useful summary.
 
 ### Classes or individual samples are hard to distinguish / miscategorized
 
-Need to show which classes are easily confused, and which samples within those classes cause problems. One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ding et al, [Querying and Mining of Time Series Data: Experimental Comparison of Representations and Distance Measures](http://www.cs.ucr.edu/~eamonn/vldb_08_Experimental_comparison_time_series.pdf) survey various techniques for distance measurements for time series data. [Li et al, Linking Temporal Records](http://www.ifi.uzh.ch/dbtg/Staff/peili/paper506-li-final.pdf) discuss methods of comparing time-series data that takes into account the typical continuity of the data. Ross et all discuss an approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time. 
+Need to show which classes are easily confused, and which samples within those classes cause problems. One way to think about this is the extent to which each samples intrudes on / is similar to samples of another class. This can be because it is a useful distinguishing example, or because it's low quality or simply mislabeled. There's not necessarily any way for the system to tell the difference between useful distinguishing examples and garbage data, so we want the user to be aware of these high information gain samples. See [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a more thorough discussion. 
+
+This scoring of information gain may be different for each classifier. For instance, in an SVM, it could be the weights assigned to each sample. (Again, see Guyon, Matic, Vapnik.) 
+
+One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ding et al, [Querying and Mining of Time Series Data: Experimental Comparison of Representations and Distance Measures](http://www.cs.ucr.edu/~eamonn/vldb_08_Experimental_comparison_time_series.pdf) survey various techniques for distance measurements for time series data. [Li et al, Linking Temporal Records](http://www.ifi.uzh.ch/dbtg/Staff/peili/paper506-li-final.pdf) discuss methods of comparing time-series data that takes into account the typical continuity of the data. Ross et all discuss an approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time. 
 
 ### False negative: an action was missed by the system
 
