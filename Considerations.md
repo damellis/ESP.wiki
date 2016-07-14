@@ -141,13 +141,17 @@ One complication here is that the data may be a time-series, so we need to summa
 
 We may also want to aggregate this confusion measure over all samples in each class, to show overall confusion between classes.
 
-### Changes to Classifier Distribution
+### Changes to Classifier Distribution from a Training Sample
 
 For some classifiers (e.g. Naive Bayes or DTW), we may be able to calculate the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence). For DTW, this might be something like the average distance of a sample to every other sample relative to the average distance of all (other) samples to each other. Or, for the GRT approach more specifically, we might look at the change to the "exemplar" sample with and without the inclusion of a given sample in the training set. 
 
 A simple approach might be doing leave-one-out training, then taking the distance from the left-out sample to its own class. This won't work for classifiers that don't implement class distances (e.g. SVM). It also may not do a good job of reflecting the extent to which a sample changes the classifier as a sample with a big distance might not affect the classifier much. For instance, in ANBC or GMM, a single far-away data point won't do much to change the overall mean and standard deviation. In DTW, a very different sample still might not change the sample that's chosen as the exemplar for the class, or the new exemplar may still be close to the previous one. 
 
 For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
+
+### Class Likelihoods for Live Data
+
+### Class Distances for Live Data
 
 ### Scoring test data
 
