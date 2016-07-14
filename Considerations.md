@@ -99,6 +99,10 @@ How do we visualize features with different scales / units? Do we need a way to 
 ## Refinement of Training Data
 
 
+### Need for additional data (or not)
+
+Would be good to have some understanding of the extent to which new training samples are doing anything. For some classifiers (e.g. SVM), this is intimately connected with the extent to which new training samples change the boundaries between classes. For other classifiers (e.g. Naive Bayes or DTW), we may also be interested in the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. 
+
 ### Classes or individual samples are hard to distinguish / miscategorized
 
 Need to show which classes are easily confused, and which samples within those classes cause problems. One way to think about this is the extent to which each samples intrudes on / is similar to samples of another class. This can be because it is a useful distinguishing example, or because it's low quality or simply mislabeled. There's not necessarily any way for the system to tell the difference between useful distinguishing examples and garbage data, so we want the user to be aware of these high information gain samples. See [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a more thorough discussion. 
@@ -123,10 +127,6 @@ Potential responses:
 Useful information:
 * distance from the live data to the predicted class
 * some measure of the extent to which / in what way each sample in that class contributed
-
-### Need for additional data (or not)
-
-Would be good to have some understanding of the extent to which new training samples are doing anything. 
 
 ### Scoring test data
 
