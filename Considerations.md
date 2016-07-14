@@ -147,7 +147,7 @@ For some classifiers (e.g. Naive Bayes or DTW), we may be able to calculate the 
 
 A simple approach might be doing leave-one-out training, then taking the distance from the left-out sample to its own class. This won't work for classifiers that don't implement class distances (e.g. SVM). It also may not do a good job of reflecting the extent to which a sample changes the classifier as a sample with a big distance might not affect the classifier much. For instance, in ANBC or GMM, a single far-away data point won't do much to change the overall mean and standard deviation. In DTW, a very different sample still might not change the sample that's chosen as the exemplar for the class, or the new exemplar may still be close to the previous one. 
 
-For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
+For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection using a one-class SVM](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
 
 ### Class Likelihoods for Live Data
 
