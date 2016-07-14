@@ -96,7 +96,23 @@ Might need to allow the user to specify parts of the test data to ignore (e.g. t
 
 How do we visualize features with different scales / units? Do we need a way to specify which units go with which features?
 
-## Refinement of Training Data
+## Things the User Might Want to Know
+
+### Is any particular training sample any good?
+
+Particularly high information gain may be a sign that the training sample is bad -- although it could also mean that it's just very useful new information.
+
+### Do I need to keep collecting data? How much impact has recently-collected data had?
+
+We might look at the information gain of each recently-collected sample. In some cases, though, even if the new sample has a low information gain (i.e. it is definitely not being confused with other classes), it still may be significantly changing the classifier boundary w.r.t. the overall feature space, which is important for null rejection. In that case, we might want to calculate some difference in the shape of the classifier's distribution with and without the sample.
+
+### Are these two classes feasible to distinguish?
+
+### How can I improve the differentiation between these two classes?
+
+## Scores We Can Calculate
+
+### 
 
 ### Impact of new data.
 
