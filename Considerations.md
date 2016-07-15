@@ -108,7 +108,7 @@ We might look at the information gain of each recently-collected sample. In some
 
 ### Are these two classes feasible to distinguish?
 
-### How can I improve the differentiation between these two classes?
+### How can I improve the differentiation between these two classes? Why was this data misclassified?
 
 ### False negative: an action was missed by the system
 
