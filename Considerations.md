@@ -159,7 +159,7 @@ Evaluation method may change based on the kind of classifier. e.g. may need to u
 
 ### Other Approaches
 
-[Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1198771) suggest two approaches:
+[Tür, Gökhan, Mazin G. Rahim, and Dilek Z. Hakkani-Tür. "Active labeling for spoken language understanding." INTERSPEECH. 2003](https://www.semanticscholar.org/paper/Active-labeling-for-spoken-language-understanding-Tür-Rahim/386ebfb1aca5e60da4da7e584d95926a88aae466/pdf) suggest two approaches:
 * scoring training data using a classifier trained on previously-labeled (and verified) data
 * scoring training data using a classifier trained on the training data itself
 Then, have the user re-label data which is given a different label by the classifier than was initially assigned by the user, or those which are given the same label but a low confidence by the classifier.
