@@ -149,7 +149,16 @@ A simple approach might be doing leave-one-out training, then taking the distanc
 
 For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection using a one-class SVM](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
 
+### Predictions for Live Data
+
+What class label is actually being predicted for the live data at each moment in time. This depends on a few things.
+* Class Likelihoods. In general the highest likelihood produces a prediction unless modified by one of the other factors.
+* Class Distances. If the distance to the most likely class exceeds a null rejection threshold, no prediction will be made.
+* Post-Processing. Timeouts or filters on the predictions may prevent them from being passed on beyond the pipeline.
+
 ### Class Likelihoods for Live Data
+
+Relatively straightforward: what is the probability that the live data belongs to each class at each moment in time? 
 
 ### Class Distances for Live Data
 
