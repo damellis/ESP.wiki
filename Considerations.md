@@ -53,6 +53,42 @@ Don't need to recollect training data when you modify the pipeline.
 
 Matching new training data to existing training data? Can we auto-suggest a class that your new sample might belong to?
 
+## Things the User Might Want to Know / Fix
+
+### Is any particular training sample any good?
+
+Particularly high information gain may be a sign that the training sample is bad -- although it could also mean that it's just very useful new information.
+
+### Do I need to keep collecting data? How much impact has recently-collected data had?
+
+We might look at the information gain of each recently-collected sample. In some cases, though, even if the new sample has a low information gain (i.e. it is definitely not being confused with other classes), it still may be significantly changing the classifier boundary w.r.t. the overall feature space, which is important for null rejection. In that case, we might want to calculate some difference in the shape of the classifier's distribution with and without the sample.
+
+### Are these two classes feasible to distinguish?
+
+### How can I improve the differentiation between these two classes?
+
+## Scores We Can Calculate
+
+### Information Gain of a Sample / Confusion with Other Classes
+
+One way to think about this is the extent to which each samples intrudes on / is similar to samples of another class. A general way to calculate this is by doing leave-one-out training of the model and then calculating the class likelihoods for the left-out sample. 
+
+We may want to specialize this scoring for different classifiers. For instance, in an SVM, we may be able to calculate information gain by using the weights assigned to each sample. [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) ~~For DTW, it might a comparison of the average distance of each sample to other samples in its class vs. its distance to the samples in other classes.~~
+
+High information gain / confusion with other classes can be because a sample is a useful distinguishing example, or because it's low quality or simply mislabeled. There's not necessarily any way for the system to tell the difference between useful distinguishing examples and garbage data, so we want the user to be aware of these high information gain samples. See [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a more thorough discussion. 
+
+One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ding et al, [Querying and Mining of Time Series Data: Experimental Comparison of Representations and Distance Measures](http://www.cs.ucr.edu/~eamonn/vldb_08_Experimental_comparison_time_series.pdf) survey various techniques for distance measurements for time series data. [Li et al, Linking Temporal Records](http://www.ifi.uzh.ch/dbtg/Staff/peili/paper506-li-final.pdf) discuss methods of comparing time-series data that takes into account the typical continuity of the data. Ross et all discuss an approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time. 
+
+We may also want to aggregate this confusion measure over all samples in each class, to show overall confusion between classes.
+
+### Changes to Classifier Distribution from a Training Sample
+
+For some classifiers (e.g. Naive Bayes or DTW), we may be able to calculate the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence). For DTW, this might be something like the average distance of a sample to every other sample relative to the average distance of all (other) samples to each other. Or, for the GRT approach more specifically, we might look at the change to the "exemplar" sample with and without the inclusion of a given sample in the training set. 
+
+A simple approach might be doing leave-one-out training, then taking the distance from the left-out sample to its own class. This won't work for classifiers that don't implement class distances (e.g. SVM). It also may not do a good job of reflecting the extent to which a sample changes the classifier as a sample with a big distance might not affect the classifier much. For instance, in ANBC or GMM, a single far-away data point won't do much to change the overall mean and standard deviation. In DTW, a very different sample still might not change the sample that's chosen as the exemplar for the class, or the new exemplar may still be close to the previous one. 
+
+For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection using a one-class SVM](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
+
 # Configuring Pipeline
 
 Includes pre-processing, feature selection, classifier selection & tuning, etc.
@@ -98,18 +134,6 @@ How do we visualize features with different scales / units? Do we need a way to 
 
 ## Things the User Might Want to Know / Fix
 
-### Is any particular training sample any good?
-
-Particularly high information gain may be a sign that the training sample is bad -- although it could also mean that it's just very useful new information.
-
-### Do I need to keep collecting data? How much impact has recently-collected data had?
-
-We might look at the information gain of each recently-collected sample. In some cases, though, even if the new sample has a low information gain (i.e. it is definitely not being confused with other classes), it still may be significantly changing the classifier boundary w.r.t. the overall feature space, which is important for null rejection. In that case, we might want to calculate some difference in the shape of the classifier's distribution with and without the sample.
-
-### Are these two classes feasible to distinguish?
-
-### How can I improve the differentiation between these two classes? Why was this data misclassified?
-
 ### False negative: an action was missed by the system
 
 Potential responses:
@@ -128,26 +152,6 @@ Useful information:
 * some measure of the extent to which / in what way each sample in that class contributed
 
 ## Scores We Can Calculate
-
-### Information Gain of a Sample / Confusion with Other Classes
-
-One way to think about this is the extent to which each samples intrudes on / is similar to samples of another class. A general way to calculate this is by doing leave-one-out training of the model and then calculating the class likelihoods for the left-out sample. 
-
-We may want to specialize this scoring for different classifiers. For instance, in an SVM, we may be able to calculate information gain by using the weights assigned to each sample. [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) ~~For DTW, it might a comparison of the average distance of each sample to other samples in its class vs. its distance to the samples in other classes.~~
-
-High information gain / confusion with other classes can be because a sample is a useful distinguishing example, or because it's low quality or simply mislabeled. There's not necessarily any way for the system to tell the difference between useful distinguishing examples and garbage data, so we want the user to be aware of these high information gain samples. See [Guyon, Matic, Vapnik, "Discovering Informative Patterns and Data Cleaning"](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-013.pdf) for a more thorough discussion. 
-
-One complication here is that the data may be a time-series, so we need to summarize predictions over time. Ding et al, [Querying and Mining of Time Series Data: Experimental Comparison of Representations and Distance Measures](http://www.cs.ucr.edu/~eamonn/vldb_08_Experimental_comparison_time_series.pdf) survey various techniques for distance measurements for time series data. [Li et al, Linking Temporal Records](http://www.ifi.uzh.ch/dbtg/Staff/peili/paper506-li-final.pdf) discuss methods of comparing time-series data that takes into account the typical continuity of the data. Ross et all discuss an approach to summarizing confusion matrices in [Performance measures for summarizing confusion matrices: the AFRL COMPASE approach](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=886864) but they aggregate over different conditions, not time. 
-
-We may also want to aggregate this confusion measure over all samples in each class, to show overall confusion between classes.
-
-### Changes to Classifier Distribution from a Training Sample
-
-For some classifiers (e.g. Naive Bayes or DTW), we may be able to calculate the extent to which a new sample changes the behavior of each individual class, independent of its effect on the separability of different classes. For instance, with Naive Bayes, we might measure the change in probability distribution using something like the [Bhattacharyya distance](https://en.wikipedia.org/wiki/Bhattacharyya_distance), [Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance), or [Kullback-Leibler divergence](https://en.wikipedia.org/wiki/Kullback–Leibler_divergence). For DTW, this might be something like the average distance of a sample to every other sample relative to the average distance of all (other) samples to each other. Or, for the GRT approach more specifically, we might look at the change to the "exemplar" sample with and without the inclusion of a given sample in the training set. 
-
-A simple approach might be doing leave-one-out training, then taking the distance from the left-out sample to its own class. This won't work for classifiers that don't implement class distances (e.g. SVM). It also may not do a good job of reflecting the extent to which a sample changes the classifier as a sample with a big distance might not affect the classifier much. For instance, in ANBC or GMM, a single far-away data point won't do much to change the overall mean and standard deviation. In DTW, a very different sample still might not change the sample that's chosen as the exemplar for the class, or the new exemplar may still be close to the previous one. 
-
-For other classifiers (e.g. SVM), class distributions may be intimately connected with the boundaries between classes (although see [outlier detection using a one-class SVM](http://scikit-learn.org/stable/modules/outlier_detection.html#outlier-detection)). 
 
 ### Predictions for Live Data
 
