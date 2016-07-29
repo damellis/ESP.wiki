@@ -5,7 +5,7 @@
 **Where:** [Jacobs Institute](http://jacobsinstitute.berkeley.edu), UC Berkeley ([map](https://goo.gl/maps/VD5eBXw6WwP2))  
 **Who:** [David A. Mellis](http://web.media.mit.edu/~mellis/), [Nick Gillian](http://nickgillian.com), [Ben Zhang](https://www.benzhang.name)
 
-**Interested?** Apply by [completing this survey](https://berkeley.qualtrics.com/SE/?SID=SV_abiSgJKLYIHUplb). Note that this workshop is part of a research project at UC Berkeley conducted by David Mellis with supervision from Bjoern Hartmann.
+**Interested?** Apply by [completing this survey](https://berkeley.qualtrics.com/SE/?SID=SV_abiSgJKLYIHUplb). _Note that this workshop is part of a research project at UC Berkeley conducted by David Mellis with supervision from Bjoern Hartmann._
 
 # Overview
 
