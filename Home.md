@@ -1,4 +1,21 @@
-ESP (Example-based Sensor Prediction) system leverages expert examples to support users in applying machine learning to a wide range of real-time sensor-based applications.
+![ESP Screenshot](https://cloud.githubusercontent.com/assets/405058/17263390/b2aff8cc-5595-11e6-9886-60e92ed0dc22.png)
+
+# Overview
+
+ESP (Example-based Sensor Prediction) system leverages expert examples to support users in applying machine learning to a wide range of real-time sensor-based applications. Machine learning pipelines are specified in code using the [Gesture Recognition Toolkit](http://nickgillian.com/grt/). This code generates a user-interface for iteratively collecting and refining training data and tuning the pipeline for particular projects. (We use [openFrameworks](http://openframeworks.cc) to render the interface.)
+
+# Applications
+
+We've built some applications to demonstrate the possibilities of the ESP system:
+* [gesture recognition using an accelerometer](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
+* speaker identification, i.e. using a microphone to tell who is talking
+* color recognition, e.g. for recognizing different objects based on their color
+* a [Touché](https://www.disneyresearch.com/project/touche-touch-and-gesture-sensing-for-the-real-world/)-like example for detecting the way someone is touching or holding an object
+* walk detection using an accelerometer
+
+# Input and Output
+
+
 
 You can learn more about the project from the [Arduino blog post](https://blog.arduino.cc/2016/04/27/machine-learning-for-the-maker-community/) or [the talk](https://youtu.be/Cby64bjbYxE).
 
