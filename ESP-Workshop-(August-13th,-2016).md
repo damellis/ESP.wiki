@@ -1,4 +1,4 @@
-# Details
+# Summary
 
 **What:** building Arduino projects using machine learning (applied to real-time sensor data)  
 **When:** August 13th, 2016, 10 am to 6 pm  
@@ -17,3 +17,7 @@ In this workshop, we'll teach you how to apply machine learning to real-time sen
 * detecting objects by identifying their colors
 
 In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognition Toolkit (GRT)](http://nickgillian.com/grt/) for machine learning. The GRT supplies a wide range of machine learning algorithms for real-time sensor data and ESP provides a user interface for working with and customizing those algorithms and their associated data.
+
+# About Machine Learning
+
+[Machine learning](https://en.wikipedia.org/wiki/Machine_learning) refers to a broad range of techniques for teaching software using example data, rather than by explicitly programming fixed rules. Machine learning has become popular for a wide range of tasks, many of which involve massive data sets of the kind collected by Google, Amazon, Baidu, and others. This workshop focuses on applying machine learning to real-time sensor data (e.g. from an Arduino or a computer's microphone). We've created machine learning pipelines for particular application domains, like gesture recognition, speaker identifications, and the others listed above. At the core of these pipelines is a machine learning algorithm, or classifier, that recognizes patterns in data based on their similar to pre-collected, labeled examples -- training data. The ESP system allows you to iteratively train the machine learning pipeline using training data collected from a live stream of sensor readings. 
