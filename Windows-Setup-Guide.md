@@ -7,7 +7,7 @@ Below is a step-by-step guide of setting up ESP project.
 3. Copy openFrameworks plugin dependencies (`third-party/ofxDatGui`, `third-party/ofxGrt`, `third-party/ofxParagraph`) into openFrameworks add-on folder (`third-party/openFrameworks/addons/`).
 4. Download the pre-compiled GRT libraries for windows. Links [here](https://github.com/damellis/ESP/wiki/Windows-Setup-Guide#grt-binary-download-link). Put the binary inside ESP folder `Xcode/ESP` and rename it as `grt.lib`.
 5. Navigate to `Xcode/ESP/` and open the project by double clicking on `ESP.sln`.
-6. In Visual Studio, go to Debug &gt; ESP Properties. In the properties dialog, select "All Configurations" at the top. Then go to "Debugging" and change "Working Directory" from "$(ProjectDir)" to "$(TargetDir)".
+6. In Visual Studio, go to Debug &gt; ESP Properties. In the properties dialog, select "All Configurations" at the top. Then go to "Debugging" and change "Working Directory" from `$(ProjectDir)` to `$(TargetDir)`
 
 You can then build the project and run it inside Visual Studio.
 
