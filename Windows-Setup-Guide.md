@@ -10,10 +10,6 @@ Below is a step-by-step guide of setting up ESP project.
 
 You can then build the project and run it inside Visual Studio.
 
-## Note
-
-It won't compile successfully for now. `ofxParagraph` should `#include <cctype>`. See https://github.com/braitsch/ofxParagraph/issues/3. You can simply ask Visual Studio to point you to the error place (`ofxParagraph.h` and add `#include <cctype>` to fix it for now.
-
 ## GRT binary download link:
 
 - [GRT Windows 64 Release (13.5 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-release-win64.lib)
