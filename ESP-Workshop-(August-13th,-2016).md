@@ -20,7 +20,18 @@ In this workshop, we'll teach you how to apply machine learning to real-time sen
 
 In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognition Toolkit (GRT)](http://nickgillian.com/grt/) for machine learning. The GRT supplies a wide range of machine learning algorithms for real-time sensor data and ESP provides a user interface for working with and customizing those algorithms and their associated data.
 
-# About Machine Learning
+# Schedule
+
+10:00 am - 10:15 am: Arrival, opening surveys.  
+10:15 am - 10:45 am: Opening discussion.  
+10:45 am - 11:45 am: Introduction / overview to ESP. ESP gesture recognition example (and tutorial). Intro to machine learning terminology.  
+11:45 am - 12:30 pm: Overview of other examples (individually)  
+12:30 pm - 1:30 pm: Lunch  
+1:30 pm - 4:30 pm: Projects  
+4:30 pm - 5:00 pm: Project presentations  
+5:00 pm - 6:00 pm: Closing surveys and discussion.  
+
+# More About Machine Learning
 
 [Machine learning](https://en.wikipedia.org/wiki/Machine_learning) refers to a broad range of techniques for teaching software using example data, rather than by explicitly programming fixed rules. Machine learning has become popular for a wide range of tasks, many of which involve massive data sets of the kind collected by Google, Amazon, Baidu, and others. 
 
