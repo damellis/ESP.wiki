@@ -13,8 +13,8 @@ It won't compile successfully for now. `ofxParagraph` should `#include <cctype>`
 
 ## GRT binary download link:
 
-- [GRT Windows 64 Release](https://dl.dropboxusercontent.com/u/4388609/grt-release-win64.lib)
-- [GRT Windows 64 Debug](https://dl.dropboxusercontent.com/u/4388609/grt-debug-win64.lib)
+- [GRT Windows 64 Release (13.5 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-release-win64.lib)
+- [GRT Windows 64 Debug (94.7 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-debug-win64.lib)
 
 ## Build GRT on your own
 
