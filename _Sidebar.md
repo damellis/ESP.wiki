@@ -3,4 +3,5 @@
 + [Applications](https://github.com/damellis/ESP/wiki/Applications)
   - [Audio Detection](https://github.com/damellis/ESP/wiki/%5BExample%5D-Simple-Audio-Detection)
   - [Gesture Recognition](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
++ [Windows Setup Guide](https://github.com/damellis/ESP/wiki/Windows-Setup-Guide)
 + [Related Projects](https://github.com/damellis/ESP/wiki/References)
