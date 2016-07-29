@@ -9,6 +9,8 @@
 
 # Overview
 
+Have you ever tried to recognize how someone was moving using an accelerometer? Or detect sounds in the environment using a microphone? Did you get stuck when it came time to write the code to do this pattern recognition? If so, you might want to learn about machine learning, a set of techniques for recognizing patterns in data. 
+
 In this workshop, we'll teach you how to apply machine learning to real-time sensor data, e.g. for use in interactive projects using Arduino and other electronics / prototyping platforms. Applications include:
 
 * recognizing gestures using an accelerometer
