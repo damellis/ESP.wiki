@@ -19,6 +19,32 @@ It won't compile successfully for now. `ofxParagraph` should `#include <cctype>`
 - [GRT Windows 64 Release (13.5 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-release-win64.lib)
 - [GRT Windows 64 Debug (94.7 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-debug-win64.lib)
 
+## Folder structure
+```
+third-party/
+├── SpaceInvaders
+├── googletest
+├── grt
+├── ofxDatGui
+├── ofxGrt
+├── ofxParagraph
+└── openFrameworks
+    ├── CHANGELOG.md
+    ├── CODE_OF_CONDUCT.md
+    ├── INSTALL.md
+    ├── LICENSE.md
+    ├── README.md
+    ├── addons
+    ├── apps
+    ├── docs
+    ├── examples
+    ├── export
+    ├── libs
+    ├── other
+    ├── projectGenerator-osx
+    └── scripts
+```
+
 ## Build GRT on your own
 
 1. Download and install [CMake](https://cmake.org/download/)
