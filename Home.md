@@ -4,6 +4,8 @@
 
 ESP (Example-based Sensor Prediction) system leverages expert examples to support users in applying machine learning to a wide range of real-time sensor-based applications. Machine learning pipelines are specified in code using the [Gesture Recognition Toolkit](http://nickgillian.com/grt/). This code generates a user-interface for iteratively collecting and refining training data and tuning the pipeline for particular projects. (We use [openFrameworks](http://openframeworks.cc) to render the interface.)
 
+You can learn more about the project from the [Arduino blog post](https://blog.arduino.cc/2016/04/27/machine-learning-for-the-maker-community/) or [the talk](https://youtu.be/Cby64bjbYxE).
+
 # Applications
 
 We've built some applications to demonstrate the possibilities of the ESP system:
@@ -15,8 +17,10 @@ We've built some applications to demonstrate the possibilities of the ESP system
 
 # Input and Output
 
+ESP supports a variety of input and output streams, including Arduino boards reading from sensors, TCP connections, and laptop microphone.
 
+# Installation Instructions
 
-You can learn more about the project from the [Arduino blog post](https://blog.arduino.cc/2016/04/27/machine-learning-for-the-maker-community/) or [the talk](https://youtu.be/Cby64bjbYxE).
+For installation instructions, see the main [README](https://github.com/damellis/ESP).
 
-For installation instructions, see the main [README](https://github.com/damellis/ESP). Also, check out the [API documentation](http://damellis.github.io/ESP/)
+Also, check out the [API documentation](http://damellis.github.io/ESP/)
