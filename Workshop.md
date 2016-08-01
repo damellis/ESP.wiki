@@ -13,7 +13,7 @@ Have you ever tried to recognize how someone was moving using an accelerometer? 
 
 In this workshop, we'll teach you how to apply machine learning to real-time sensor data, e.g. for use in interactive projects using Arduino and other electronics / prototyping platforms. Applications include:
 
-* recognizing gestures using an accelerometer
+* [recognizing gestures using an accelerometer](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
 * recognizing how people are touching an object using capacitive sensing
 * identifying people from their voices using a microphone
 * detecting objects by identifying their colors
