@@ -18,7 +18,7 @@ In this workshop, we'll teach you how to apply machine learning to real-time sen
 * identifying people from their voices using a microphone
 * detecting objects by identifying their colors
 
-In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognition Toolkit (GRT)](http://nickgillian.com/grt/) for machine learning. The GRT supplies a wide range of machine learning algorithms for real-time sensor data and ESP provides a user interface for working with and customizing those algorithms and their associated data.
+In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognition Toolkit (GRT)](http://nickgillian.com/grt/) for machine learning. The GRT supplies a wide range of machine learning algorithms for real-time sensor data and ESP provides a user interface for working with and customizing those algorithms and their associated data. We'll have a range of Arduino boards and sensors on hand for participants to experiment with.
 
 # Schedule
 
