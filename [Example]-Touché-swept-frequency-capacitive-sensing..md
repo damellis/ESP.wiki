@@ -27,3 +27,9 @@ Download: [https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_
 # ESP Example
 
 We're using the user_touche.cpp example in the ESP download. For the moment, there's no pre-compiled binary for this example, so you'll need to compile ESP from source. See the [installation instructions](https://github.com/damellis/ESP/).
+
+# Usage
+
+This example looks for different configurations of capacitance. Remember capacitance is created by proximity between two conductive surfaces or objects. So you might alligator clip to a conductive object like a metal tray, the water in some container, a plant, a banana, etc. (The alligator clip goes one of the legs of the 10 nF capacitor to the object, as shown in the circuit diagram above.) Then, depending on how you touch the object, the detected capacitance will change, allowing ESP to recognize the different touches or grasps.
+
+If you use a highly conductive object like metal, you'll probably need a thin insulating layer between the object and your hands. For less conductive objects like water or organic material, you should be able to touch the objects directly.
