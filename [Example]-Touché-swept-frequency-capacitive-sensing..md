@@ -9,3 +9,21 @@ We're using the following circuit. The labeling of the Arduino pins is a little 
 ![Touché circuit.](https://cloud.githubusercontent.com/assets/405058/17348588/ff6d94f6-58cb-11e6-9ad5-e218bba4c5ab.jpg)
 
 Components: [100 pF capacitor](https://www.digikey.com/short/3mz374), [10 nF (10,000 pF) capacitor](https://www.digikey.com/short/3mz3t7), [10 mH inductor](https://www.digikey.com/short/3mz3t9), [1N4148 diode](https://www.digikey.com/short/3mz3tr), 10K resistor, 3.3K resistor, 1M resistor.
+
+# Arduino Code
+
+**Input Only**
+
+We've modified Mads's code to create an Arduino example that generates different frequencies on pin 9 and, for each, measures the capacitive on analog input 0. These are sent over serial to ESP.
+
+Download: [https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche/Touche.ino](Touche.ino)
+
+**Input and Output**
+
+We've also made a version that receives predictions from ESP and turns on an LED that correspond to the prediction. To use, connect LEDs to pins 2, 3, and 4.
+
+Download: [https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_LEDs/Touche_LEDs.ino](https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_LEDs/Touche_LEDs.ino)
+
+# ESP Example
+
+We're using the user_touche.cpp example in the ESP download. See the [installation instructions](https://github.com/damellis/ESP/).
