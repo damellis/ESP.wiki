@@ -15,6 +15,8 @@ We've built some applications to demonstrate the possibilities of the ESP system
 * a [Touché](https://www.disneyresearch.com/project/touche-touch-and-gesture-sensing-for-the-real-world/)-like example for detecting the way someone is touching or holding an object
 * walk detection using an accelerometer
 
+We've also written up some [[notes on other possible applications | Applications]].
+
 # Input and Output
 
 ESP supports a variety of input and output streams, including Arduino boards reading from sensors, TCP connections, and laptop microphone.
