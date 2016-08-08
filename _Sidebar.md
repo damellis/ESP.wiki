@@ -2,6 +2,7 @@
 + [Considerations](https://github.com/damellis/ESP/wiki/Considerations)
 + [Applications](https://github.com/damellis/ESP/wiki/Applications)
   - [Audio Detection](https://github.com/damellis/ESP/wiki/%5BExample%5D-Simple-Audio-Detection)
+  - [Color Sensing](https://github.com/damellis/ESP/wiki/%5BExample%5D-Color-Detection)
   - [Gesture Recognition](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
   - [Touché touch detection](https://github.com/damellis/ESP/wiki/%5BExample%5D-Touché-swept-frequency-capacitive-sensing)
 + [Windows Setup Guide](https://github.com/damellis/ESP/wiki/Windows-Setup-Guide)
