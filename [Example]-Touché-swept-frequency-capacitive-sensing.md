@@ -28,7 +28,7 @@ Download: [https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_
 
 # ESP Example
 
-We're using the user_touche.cpp example in the ESP download. For the moment, there's no pre-compiled binary for this example, so you'll need to compile ESP from source. See the [installation instructions](https://github.com/damellis/ESP/).
+We're using the user_touche.cpp example in the ESP download. For the moment, there's no pre-compiled binary for this example, so you'll need to compile ESP from source. See the [installation instructions](https://github.com/damellis/ESP/). Be sure to uncomment the `#include "examples/user_touche.cpp"` line in user.cpp (and comment out any other #included example).
 
 # Usage
 
