@@ -14,3 +14,9 @@ We're using a [TCS34725 color sensor breakout](https://www.adafruit.com/products
 Place the Arduino and color sensor in an optically isolated environment. That is, when you place the object to be recognized in front of the color sensor, the color sensor should be completely enclosed. Otherwise, the color readings will vary based on ambient light levels.
 
 ![](https://cloud.githubusercontent.com/assets/405058/17499161/96e9f96a-5d80-11e6-86aa-52630ab37d9a.jpg)
+
+# Arduino Code
+
+We're using a simple Arduino program that reads the color sensor values and sends them over USB serial to ESP. It requires the [Adafruit TCS34725 library](https://github.com/adafruit/Adafruit_TCS34725).
+
+Download: [ColorSensor.ino](https://raw.githubusercontent.com/damellis/ESP/master/Arduino/ColorSensor/ColorSensor.ino)
