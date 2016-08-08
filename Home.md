@@ -11,8 +11,8 @@ You can learn more about the project from the [Arduino blog post](https://blog.a
 We've built some applications to demonstrate the possibilities of the ESP system:
 * [gesture recognition using an accelerometer](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
 * speaker identification, i.e. using a microphone to tell who is talking
-* color recognition, e.g. for recognizing different objects based on their color
-* a [Touché-like example](https://github.com/damellis/ESP/wiki/%5BExample%5D-Touché-swept-frequency-capacitive-sensing) for detecting the way someone is touching or holding an object
+* [[color recognition | [Example]-Color-Detection]], e.g. for recognizing different objects based on their color
+* a [[Touché-like example | [Example]-Touché-swept-frequency-capacitive-sensing]] for detecting the way someone is touching or holding an object
 * walk detection using an accelerometer
 
 We've also written up some [[notes on other possible applications | Applications]].
