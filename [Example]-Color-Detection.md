@@ -1,0 +1,14 @@
+# Overview
+
+This example recognizes objects of different colors using a color sensor. While this is something that might be possible to do with hard-coded values, the use of machine learning and the ESP system offers a few advantages. One advantage is that this example can learn a range of color values for each object, using them to generate a probability distribution of colors that correspond to the object. The ESP system can also help with understanding whether or not two objects are too similar in color to be reliably distinguished. 
+
+# Circuit
+
+We're using a [TCS34725 color sensor breakout](https://www.adafruit.com/products/1334) from Adafruit.  Connect:
+
+* TCS34725 Vin to Arduino 5V
+* TCS34725 GND to Arduino GND
+* TCS34725 SDA to Arduino SDA (or A4 on the Arduino Uno)
+* TCS34725 SCL to Arduino SCL (or A5 on the Arduino Uno)
+
+Place the Arduino and color sensor in an optically isolated environment. That is, when you place the object to be recognized in front of the color sensor, the color sensor should be completely enclosed. Otherwise, the color readings will vary based on ambient light levels.
