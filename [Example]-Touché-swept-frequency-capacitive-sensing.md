@@ -8,6 +8,8 @@ We're using the following circuit. The labeling of the Arduino pins is a little 
 
 ![Touché circuit.](https://cloud.githubusercontent.com/assets/405058/17348588/ff6d94f6-58cb-11e6-9ad5-e218bba4c5ab.jpg)
 
+![Touche Circuit Photo](https://cloud.githubusercontent.com/assets/405058/17499238/016ca6ca-5d81-11e6-92b7-3d0bcf0dc0c4.jpg)
+
 Components: [100 pF capacitor](https://www.digikey.com/short/3mz374), [10 nF (10,000 pF) capacitor](https://www.digikey.com/short/3mz3t7), [10 mH inductor](https://www.digikey.com/short/3mz3t9), [1N4148 diode](https://www.digikey.com/short/3mz3tr), 10K resistor, 3.3K resistor, 1M resistor.
 
 # Arduino Code
