@@ -12,3 +12,5 @@ We're using a [TCS34725 color sensor breakout](https://www.adafruit.com/products
 * TCS34725 SCL to Arduino SCL (or A5 on the Arduino Uno)
 
 Place the Arduino and color sensor in an optically isolated environment. That is, when you place the object to be recognized in front of the color sensor, the color sensor should be completely enclosed. Otherwise, the color readings will vary based on ambient light levels.
+
+![](https://cloud.githubusercontent.com/assets/405058/17499161/96e9f96a-5d80-11e6-86aa-52630ab37d9a.jpg)
