@@ -20,3 +20,7 @@ Place the Arduino and color sensor in an optically isolated environment. That is
 We're using a simple Arduino program that reads the color sensor values and sends them over USB serial to ESP. It requires the [Adafruit TCS34725 library](https://github.com/adafruit/Adafruit_TCS34725). The library is included in the ESP repository. To use it, set your Arduino sketchbook to the ESP/Arduino directory.
 
 Download: [ColorSensor.ino](https://raw.githubusercontent.com/damellis/ESP/master/Arduino/ColorSensor/ColorSensor.ino)
+
+# ESP Example
+
+We're using the user_color_sensor.cpp example in the ESP download. For the moment, there's no pre-compiled binary for this example, so you'll need to compile ESP from source. See the [installation instructions](https://github.com/damellis/ESP/). Be sure to uncomment the `#include "examples/user_color_sensor.cpp"` line in user.cpp (and comment out any other #included example).
