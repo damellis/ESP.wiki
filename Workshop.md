@@ -22,7 +22,7 @@ In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognitio
 
 # Schedule
 
-10:00 am - 10:15 am: Arrival, opening surveys.  
+10:00 am - 10:15 am: Arrival, [opening surveys](https://berkeley.qualtrics.com/SE/?SID=SV_50SYcIokDbSGbfT).  
 10:15 am - 10:45 am: Opening discussion.  
 10:45 am - 11:45 am: Introduction / overview to ESP. ESP gesture recognition example (and tutorial). Intro to machine learning terminology.  
 11:45 am - 12:30 pm: Overview of other examples (individually)  
