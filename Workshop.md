@@ -29,7 +29,7 @@ In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognitio
 12:30 pm - 1:30 pm: Lunch  
 1:30 pm - 4:30 pm: Projects  
 4:30 pm - 5:00 pm: Project presentations  
-5:00 pm - 6:00 pm: Closing surveys and discussion.  
+5:00 pm - 6:00 pm: [Closing surveys](https://berkeley.qualtrics.com/SE/?SID=SV_eXTyHGDsgCRmVrD) and discussion.  
 
 # More About Machine Learning
 
