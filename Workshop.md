@@ -14,9 +14,9 @@ Have you ever tried to recognize how someone was moving using an accelerometer? 
 In this workshop, we'll teach you how to apply machine learning to real-time sensor data, e.g. for use in interactive projects using Arduino and other electronics / prototyping platforms. Applications include:
 
 * [recognizing gestures using an accelerometer](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
-* recognizing how people are touching an object using capacitive sensing
+* [[recognizing how people are touching an object using capacitive sensing | [Example] Touché swept frequency capacitive sensing]]
 * identifying people from their voices using a microphone
-* detecting objects by identifying their colors
+* [[detecting objects by identifying their colors | [Example] Color Detection]]
 
 In the workshop, we'll use the [[ESP system | Home]] and the [Gesture Recognition Toolkit (GRT)](http://nickgillian.com/grt/) for machine learning. The GRT supplies a wide range of machine learning algorithms for real-time sensor data and ESP provides a user interface for working with and customizing those algorithms and their associated data. We'll have a range of Arduino boards and sensors on hand for participants to experiment with.
 
