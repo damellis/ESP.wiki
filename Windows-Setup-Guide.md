@@ -13,8 +13,10 @@ You can then build the project and run it inside Visual Studio.
 
 ## GRT binary download link:
 
-- [GRT Windows 64 Release (13.5 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-release-win64.lib)
-- [GRT Windows 64 Debug (94.7 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-debug-win64.lib)
+- [GRT Windows 64 Release (13.5 MB)](https://github.com/damellis/grt/releases/download/e1cd0b5/grt-release.lib)
+- [GRT Windows 64 Debug (94.7 MB)](https://github.com/damellis/grt/releases/download/e1cd0b5/grt-debug.lib)
+- ~~[Previous GRT Windows 64 Release (13.5 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-release-win64.lib)~~
+- ~~[Previous GRT Windows 64 Debug (94.7 MB)](https://dl.dropboxusercontent.com/u/4388609/grt-debug-win64.lib)~~
 
 ## Folder structure
 ```
