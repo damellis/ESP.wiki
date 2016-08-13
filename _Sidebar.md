@@ -6,4 +6,5 @@
   - [Gesture Recognition](https://create.arduino.cc/projecthub/mellis/gesture-recognition-using-accelerometer-and-esp-mac-only-71faa1)
   - [Touché touch detection](https://github.com/damellis/ESP/wiki/%5BExample%5D-Touché-swept-frequency-capacitive-sensing)
 + [Windows Setup Guide](https://github.com/damellis/ESP/wiki/Windows-Setup-Guide)
++ [Workshop](https://github.com/damellis/ESP/wiki/Workshop)
 + [Related Projects](https://github.com/damellis/ESP/wiki/References)
