@@ -18,13 +18,13 @@ Components: [100 pF capacitor](https://www.digikey.com/short/3mz374), [10 nF (10
 
 We've modified Mads's code to create an Arduino example that generates different frequencies on pin 9 and, for each, measures the capacitive on analog input 0. These are sent over serial to ESP.
 
-Download: [https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche/Touche.ino](Touche.ino)
+Download: [Touche.ino](https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche/Touche.ino)
 
 **Input and Output**
 
 We've also made a version that receives predictions from ESP and turns on an LED that correspond to the prediction. To use, connect LEDs to pins 2, 3, and 4.
 
-Download: [https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_LEDs/Touche_LEDs.ino](https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_LEDs/Touche_LEDs.ino)
+Download: [Touche_LEDs.ino](https://raw.githubusercontent.com/damellis/ESP/master/Arduino/Touche_LEDs/Touche_LEDs.ino)
 
 # ESP Example
 
